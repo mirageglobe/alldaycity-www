@@ -1,7 +1,7 @@
 {
   "name": "alldaycity",
   "place": "penang",
-  "count": 102,
+  "count": 116,
   "listings": [
     {
       "uid": "0000003",
@@ -32,6 +32,145 @@
       ],
       "url": "https://www.alldaycity.com/l/0000006/",
       "link": "https://theforestorigin.com"
+    },
+    {
+      "uid": "96e912050d266659",
+      "title": "[full-time | remote] student advisor",
+      "company": "think academy",
+      "description": "You will act as a remote Student Advisor who serves as the first point of contact for prospective and existing math course customers, handling inquiries, providing consultations, resolving issues, and maintaining detailed customer records.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "himalayas",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "MYS"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": 5599,
+        "max": 7188,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/96e912050d266659/",
+      "link": "https://www.piperpiperpiper.com/jobs/96e912050d266659/"
+    },
+    {
+      "uid": "93b7130af3348ed0",
+      "title": "d2c video editor - ai editing workflow",
+      "company": "elavate collagen",
+      "description": "You will create high-production video ads for Meta by editing VSLs, AI voiceovers, and animation clips from briefs while scaling winning content.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "dynamitejobs",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "ARE",
+        "ARG",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BIH",
+        "BOL",
+        "BRA",
+        "CAN",
+        "CHE",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DOM",
+        "ECU",
+        "EGY",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GHA",
+        "GRC",
+        "GTM",
+        "HKG",
+        "HND",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ISR",
+        "ITA",
+        "JPN",
+        "KEN",
+        "KOR",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDA",
+        "MEX",
+        "MKD",
+        "MLT",
+        "MNE",
+        "MYS",
+        "NGA",
+        "NIC",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "POL",
+        "PRT",
+        "PRY",
+        "ROU",
+        "SAU",
+        "SGP",
+        "SLV",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TUR",
+        "TWN",
+        "UKR",
+        "URY",
+        "USA",
+        "VEN",
+        "VNM",
+        "ZAF"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": 3776,
+        "max": 6458,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/93b7130af3348ed0/",
+      "link": "https://www.piperpiperpiper.com/jobs/93b7130af3348ed0/"
     },
     {
       "uid": "9a85835f4782e712",
@@ -68,8 +207,8 @@
       ],
       "posted": "2026-11-23",
       "salary": {
-        "min": 5208,
-        "max": 14167,
+        "min": 5214,
+        "max": 14190,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -121,8 +260,8 @@
       ],
       "posted": "2026-11-21",
       "salary": {
-        "min": 7134,
-        "max": 16777,
+        "min": 7160,
+        "max": 16728,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -233,8 +372,8 @@
       ],
       "posted": "2026-11-21",
       "salary": {
-        "min": 8261,
-        "max": 15502,
+        "min": 6466,
+        "max": 15600,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -321,6 +460,33 @@
       },
       "url": "https://www.alldaycity.com/l/1720fceee7248e7b/",
       "link": "https://www.piperpiperpiper.com/jobs/1720fceee7248e7b/"
+    },
+    {
+      "uid": "1f703574f7b6adf6",
+      "title": "engineering manager - realtime",
+      "company": "supabase",
+      "description": "You will lead the Realtime team responsible for managing low-latency messaging, user state synchronization, and database change tracking across a globally distributed Elixir cluster.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-12",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/1f703574f7b6adf6/",
+      "link": "https://www.piperpiperpiper.com/jobs/1f703574f7b6adf6/"
     },
     {
       "uid": "b3cdaffecbe6ac7f",
@@ -416,14 +582,41 @@
       ],
       "posted": "2026-11-11",
       "salary": {
-        "min": 5884,
-        "max": 17906,
+        "min": 5834,
+        "max": 17974,
         "currency": "USD",
         "period": "month",
         "estimated": true
       },
       "url": "https://www.alldaycity.com/l/b3cdaffecbe6ac7f/",
       "link": "https://www.piperpiperpiper.com/jobs/b3cdaffecbe6ac7f/"
+    },
+    {
+      "uid": "7ccf6318390fc5c9",
+      "title": "developer relations engineer",
+      "company": "supabase",
+      "description": "You will create high-impact technical content such as videos and guides to help developers learn Supabase, build real-world projects using the platform, and represent the company at community events and livestreams.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-11",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/7ccf6318390fc5c9/",
+      "link": "https://www.piperpiperpiper.com/jobs/7ccf6318390fc5c9/"
     },
     {
       "uid": "f7fd357469a41b67",
@@ -520,7 +713,7 @@
       "posted": "2026-11-10",
       "salary": {
         "min": 6250,
-        "max": 14333,
+        "max": 14584,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -632,7 +825,7 @@
       "posted": "2026-11-07",
       "salary": {
         "min": 4167,
-        "max": 10521,
+        "max": 10416,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -658,8 +851,8 @@
       ],
       "posted": "2026-11-05",
       "salary": {
-        "min": 4631,
-        "max": 11820,
+        "min": 4584,
+        "max": 12084,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -685,8 +878,8 @@
       ],
       "posted": "2026-11-05",
       "salary": {
-        "min": 5884,
-        "max": 17906,
+        "min": 5834,
+        "max": 17974,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -712,14 +905,41 @@
       ],
       "posted": "2026-11-05",
       "salary": {
-        "min": 4631,
-        "max": 11820,
+        "min": 4584,
+        "max": 12084,
         "currency": "USD",
         "period": "month",
         "estimated": true
       },
       "url": "https://www.alldaycity.com/l/66593490fc77ed3f/",
       "link": "https://www.piperpiperpiper.com/jobs/66593490fc77ed3f/"
+    },
+    {
+      "uid": "ce27c92b08f1f053",
+      "title": "senior developer relations, twitter brand rep",
+      "company": "supabase",
+      "description": "You will act as a trusted brand ambassador on Twitter by posting, replying to, and participating in developer conversations daily. You will share useful content about launches and industry trends while representing the company at events and podcasts.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-04",
+      "salary": {
+        "min": 7500,
+        "max": 8438,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/ce27c92b08f1f053/",
+      "link": "https://www.piperpiperpiper.com/jobs/ce27c92b08f1f053/"
     },
     {
       "uid": "aae8916dd1c8ddf7",
@@ -766,8 +986,8 @@
       ],
       "posted": "2026-10-31",
       "salary": {
-        "min": 7083,
-        "max": 18151,
+        "min": 7188,
+        "max": 18728,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -793,8 +1013,8 @@
       ],
       "posted": "2026-10-31",
       "salary": {
-        "min": 7083,
-        "max": 18151,
+        "min": 7188,
+        "max": 18728,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -827,8 +1047,8 @@
       ],
       "posted": "2026-10-31",
       "salary": {
-        "min": 5884,
-        "max": 17906,
+        "min": 5834,
+        "max": 17974,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1218,7 +1438,7 @@
       "posted": "2026-10-22",
       "salary": {
         "min": 6250,
-        "max": 14333,
+        "max": 14584,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1436,8 +1656,8 @@
       ],
       "posted": "2026-10-20",
       "salary": {
-        "min": 7134,
-        "max": 16777,
+        "min": 7160,
+        "max": 16728,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1463,7 +1683,7 @@
       ],
       "posted": "2026-10-20",
       "salary": {
-        "min": 3750,
+        "min": 3776,
         "max": 6458,
         "currency": "USD",
         "period": "month",
@@ -1490,7 +1710,7 @@
       ],
       "posted": "2026-10-19",
       "salary": {
-        "min": 3750,
+        "min": 3776,
         "max": 6458,
         "currency": "USD",
         "period": "month",
@@ -1517,8 +1737,8 @@
       ],
       "posted": "2026-10-19",
       "salary": {
-        "min": 5000,
-        "max": 10592,
+        "min": 4938,
+        "max": 11562,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1544,8 +1764,8 @@
       ],
       "posted": "2026-10-18",
       "salary": {
-        "min": 5000,
-        "max": 10592,
+        "min": 4938,
+        "max": 11562,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1571,8 +1791,8 @@
       ],
       "posted": "2026-10-18",
       "salary": {
-        "min": 5000,
-        "max": 10592,
+        "min": 4938,
+        "max": 11562,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1705,8 +1925,8 @@
       ],
       "posted": "2026-10-14",
       "salary": {
-        "min": 5884,
-        "max": 17906,
+        "min": 5834,
+        "max": 17974,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1759,8 +1979,8 @@
       ],
       "posted": "2026-10-11",
       "salary": {
-        "min": 4631,
-        "max": 11820,
+        "min": 4584,
+        "max": 12084,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1893,8 +2113,8 @@
       ],
       "posted": "2026-10-07",
       "salary": {
-        "min": 7083,
-        "max": 18151,
+        "min": 7188,
+        "max": 18728,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1920,8 +2140,8 @@
       ],
       "posted": "2026-10-07",
       "salary": {
-        "min": 7083,
-        "max": 18151,
+        "min": 7188,
+        "max": 18728,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1947,8 +2167,8 @@
       ],
       "posted": "2026-10-06",
       "salary": {
-        "min": 4631,
-        "max": 11820,
+        "min": 4584,
+        "max": 12084,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1991,8 +2211,8 @@
       ],
       "posted": "2026-10-06",
       "salary": {
-        "min": 4631,
-        "max": 11820,
+        "min": 4584,
+        "max": 12084,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2045,8 +2265,8 @@
       ],
       "posted": "2026-10-05",
       "salary": {
-        "min": 4631,
-        "max": 11820,
+        "min": 4584,
+        "max": 12084,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2183,13 +2403,202 @@
       "posted": "2026-10-02",
       "salary": {
         "min": 6250,
-        "max": 14333,
+        "max": 14584,
         "currency": "USD",
         "period": "month",
         "estimated": true
       },
       "url": "https://www.alldaycity.com/l/0b9f35dc334cb9ec/",
       "link": "https://www.piperpiperpiper.com/jobs/0b9f35dc334cb9ec/"
+    },
+    {
+      "uid": "dec82759a8377aed",
+      "title": "room, green lane",
+      "description": "middle room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$133 / month (≈RM550)"
+      },
+      "url": "https://www.alldaycity.com/l/dec82759a8377aed/",
+      "link": "https://www.ibilik.com/room-rentals/019fe472-0d63-7861-88f3-794737e77276/air-cond-room-at-island-glades-for-rent-aewo"
+    },
+    {
+      "uid": "dd783be3d699f0a1",
+      "title": "room, sungai ara",
+      "description": "middle room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$121 / month (≈RM500)"
+      },
+      "url": "https://www.alldaycity.com/l/dd783be3d699f0a1/",
+      "link": "https://www.ibilik.com/room-rentals/019fdf95-bd70-7c80-af25-bd9fbaf6d59e/one-imperial-bayan-lepas"
+    },
+    {
+      "uid": "d7e40fef468048b3",
+      "title": "room, seberang perai",
+      "description": "single room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$87 / month (≈RM360)"
+      },
+      "url": "https://www.alldaycity.com/l/d7e40fef468048b3/",
+      "link": "https://www.ibilik.com/room-rentals/019fe064-d6ef-7461-be50-c429f1cdb306/aircond-room-at-taman-inderawasih-perai-4g3d"
+    },
+    {
+      "uid": "8742a9990ac0cf0c",
+      "title": "room, gurney drive",
+      "description": "master room, private bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$133 / month (≈RM550)"
+      },
+      "url": "https://www.alldaycity.com/l/8742a9990ac0cf0c/",
+      "link": "https://www.ibilik.com/room-rentals/019b4f66-a119-7332-b2af-6deb3e0ed767/single-room-at-gurney-area"
+    },
+    {
+      "uid": "37b055db223f7ce5",
+      "title": "room, seberang perai",
+      "description": "middle room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$194 / month (≈RM800)"
+      },
+      "url": "https://www.alldaycity.com/l/37b055db223f7ce5/",
+      "link": "https://www.ibilik.com/room-rentals/019d5954-14a2-7db0-9f8a-8cd21e84b8fd/middle-room-6a0w"
+    },
+    {
+      "uid": "36bd21882097672b",
+      "title": "room, seberang perai",
+      "description": "master room, private bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$146 / month (≈RM600)"
+      },
+      "url": "https://www.alldaycity.com/l/36bd21882097672b/",
+      "link": "https://www.ibilik.com/room-rentals/019aeae2-01fc-7580-acc3-dafc58a17cfb/master-room-at-k-residence-seberang-jaya-seberang-perai"
+    },
+    {
+      "uid": "34b7efc595feb30f",
+      "title": "room, seberang perai",
+      "description": "single room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$109 / month (≈RM450)"
+      },
+      "url": "https://www.alldaycity.com/l/34b7efc595feb30f/",
+      "link": "https://www.ibilik.com/room-rentals/019fe484-8ef4-7aa0-889a-f7d79d7c0ae3/single-room-perwi-butterworth"
+    },
+    {
+      "uid": "14a41c2f660f0567",
+      "title": "room, seberang perai",
+      "description": "single room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$97 / month (≈RM400)"
+      },
+      "url": "https://www.alldaycity.com/l/14a41c2f660f0567/",
+      "link": "https://www.ibilik.com/room-rentals/019aeae3-397b-7c02-9bed-80ea585c9190/k-residence-small-room-seberang-jaya-8248440"
+    },
+    {
+      "uid": "084753841b9f1b14",
+      "title": "room, teluk kumbar",
+      "description": "middle room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$143 / month (≈RM590)"
+      },
+      "url": "https://www.alldaycity.com/l/084753841b9f1b14/",
+      "link": "https://www.ibilik.com/room-rentals/019aeae5-3b63-7281-8b89-7a097ef090b8/platinum-3-furnished-aircond-middle-room-include-utilities-share-bathroom-mix-gender"
     },
     {
       "uid": "cc2f44bcd3ac8225",
