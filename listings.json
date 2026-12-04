@@ -1,7 +1,7 @@
 {
   "name": "alldaycity",
   "place": "london",
-  "count": 382,
+  "count": 404,
   "listings": [
     {
       "uid": "0000003",
@@ -124,6 +124,621 @@
       "link": "https://theflowerclubldn.co.uk"
     },
     {
+      "uid": "ee0811889e23cbb2",
+      "title": "functional software engineer",
+      "company": "obsidian systems",
+      "description": "You will design, develop, and maintain functional software using strong typing and domain modelling principles while collaborating with client teams to solve complex engineering problems in blockchain and distributed systems.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "CAN",
+        "GBR",
+        "USA"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": 6250,
+        "max": 14938,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/ee0811889e23cbb2/",
+      "link": "https://www.piperpiperpiper.com/jobs/ee0811889e23cbb2/"
+    },
+    {
+      "uid": "6e9e80aba3fe4dc9",
+      "title": "graphic designer - freelance",
+      "company": "buynomics",
+      "description": "You will create graphic assets including print materials, social media posts, and presentations for the marketing team. You will also produce video animations and design digital marketing campaigns using AI tools while adhering to a strict brand design system.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BIH",
+        "CHE",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDA",
+        "MKD",
+        "MLT",
+        "MNE",
+        "NLD",
+        "NOR",
+        "POL",
+        "PRT",
+        "ROU",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "TUR",
+        "UKR"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": 5000,
+        "max": 12500,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/6e9e80aba3fe4dc9/",
+      "link": "https://www.piperpiperpiper.com/jobs/6e9e80aba3fe4dc9/"
+    },
+    {
+      "uid": "7d6419fe49fbfa46",
+      "title": "senior full stack engineer | experimentation - product analytics | uk | remote",
+      "company": "grafana labs",
+      "description": "You will own the engineering of a new product that lets users define experiments, connect them to feature flags, and receive statistically sound results. You will partner with data scientists on Bayesian analysis engines, work with data engineers on event pipelines, and integrate with Grafana's existing user-experience stack like Faro and Frontend Observability.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "DEU",
+        "ESP",
+        "GBR",
+        "IRL",
+        "SWE"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": 10169,
+        "max": 12766,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/7d6419fe49fbfa46/",
+      "link": "https://www.piperpiperpiper.com/jobs/7d6419fe49fbfa46/"
+    },
+    {
+      "uid": "fe92d006810ffb9b",
+      "title": "senior full stack engineer | experimentation - product analytics | sweden | remote",
+      "company": "grafana labs",
+      "description": "You will own the engineering of a new product that lets users define experiments, connect them to feature flags, and receive statistically sound results. You will partner with data scientists on Bayesian analysis engines, work with data engineers on event pipelines, and integrate with Grafana's existing user-experience stack like Faro and Frontend Observability.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "DEU",
+        "ESP",
+        "GBR",
+        "IRL",
+        "SWE"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": 6544,
+        "max": 8176,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/fe92d006810ffb9b/",
+      "link": "https://www.piperpiperpiper.com/jobs/fe92d006810ffb9b/"
+    },
+    {
+      "uid": "4ef75a841d644d4f",
+      "title": "senior full stack engineer | experimentation - product analytics | spain | remote",
+      "company": "grafana labs",
+      "description": "You will own the engineering of a new product that lets users define hypotheses, configure experiments, and view results through Grafana. You will work with data scientists on statistics, data engineers on event pipelines, and product stakeholders to ship production code while mentoring teammates.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "DEU",
+        "ESP",
+        "GBR",
+        "IRL",
+        "SWE"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": 7669,
+        "max": 9654,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/4ef75a841d644d4f/",
+      "link": "https://www.piperpiperpiper.com/jobs/4ef75a841d644d4f/"
+    },
+    {
+      "uid": "18f3c6262399e86c",
+      "title": "senior full stack engineer | experimentation - product analytics | ireland | remote",
+      "company": "grafana labs",
+      "description": "You will own the engineering of a new product that lets users define hypotheses, configure experiments, and view results through Grafana. You will work with data scientists on statistics, data engineers on event pipelines, and product stakeholders to ship production code while mentoring teammates.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "DEU",
+        "ESP",
+        "GBR",
+        "IRL",
+        "SWE"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": 9654,
+        "max": 12090,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/18f3c6262399e86c/",
+      "link": "https://www.piperpiperpiper.com/jobs/18f3c6262399e86c/"
+    },
+    {
+      "uid": "4c3c5eaa2dd6fd73",
+      "title": "senior full stack engineer | experimentation - product analytics | germany | remote",
+      "company": "grafana labs",
+      "description": "You will own the engineering of a new Grafana product that defines and executes A/B tests, connecting them to feature flags and telemetry while building a statistics engine to provide trustworthy results.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "DEU",
+        "ESP",
+        "GBR",
+        "IRL",
+        "SWE"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": 9022,
+        "max": 11278,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/4c3c5eaa2dd6fd73/",
+      "link": "https://www.piperpiperpiper.com/jobs/4c3c5eaa2dd6fd73/"
+    },
+    {
+      "uid": "43912f9a8673afbe",
+      "title": "senior ai engineer - grafana ai/ml | united kingdom | remote",
+      "company": "grafana labs",
+      "description": "You will develop AI-powered features that automate incident detection and resolution using LLMs and agent frameworks, while collaborating with data analysts and product managers to integrate these tools into existing workflows.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "GBR"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": 10224,
+        "max": 12780,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/43912f9a8673afbe/",
+      "link": "https://www.piperpiperpiper.com/jobs/43912f9a8673afbe/"
+    },
+    {
+      "uid": "b8512bbfb43e245c",
+      "title": "sales representative",
+      "company": "veta virtual",
+      "description": "You will contact potential clients via phone, email, or online messages to learn their needs, explain products clearly, and handle objections while building relationships that lead to sales.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-12-02",
+      "salary": {
+        "min": 5208,
+        "max": 14250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/b8512bbfb43e245c/",
+      "link": "https://www.piperpiperpiper.com/jobs/b8512bbfb43e245c/"
+    },
+    {
+      "uid": "4fc3176f54458c8c",
+      "title": "paid media strategist: google & li",
+      "company": "properexpression",
+      "description": "You will own paid media strategy and execution for large client accounts, including launching, testing, tuning, and scaling campaigns on Google Ads, LinkedIn Ads, Meta Ads, and Bing Ads while writing SEC-regulated ad copy.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-12-02",
+      "salary": {
+        "min": 5242,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/4fc3176f54458c8c/",
+      "link": "https://www.piperpiperpiper.com/jobs/4fc3176f54458c8c/"
+    },
+    {
+      "uid": "4f45726ff397b820",
+      "title": "middle/senior smm manager (scriptwriter)",
+      "company": "genesis",
+      "description": "You will own expert accounts end-to-end by writing viral scripts, creating content strategies, and driving revenue through clicks and sales while managing production quality.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BIH",
+        "CHE",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDA",
+        "MKD",
+        "MLT",
+        "MNE",
+        "NLD",
+        "NOR",
+        "POL",
+        "PRT",
+        "ROU",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "TUR",
+        "UKR"
+      ],
+      "posted": "2026-12-02",
+      "salary": {
+        "min": 3750,
+        "max": 6458,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/4f45726ff397b820/",
+      "link": "https://www.piperpiperpiper.com/jobs/4f45726ff397b820/"
+    },
+    {
+      "uid": "cbcc067a0d51187f",
+      "title": "account executive",
+      "company": "euler",
+      "description": "You will act as a self-motivated Account Executive responsible for identifying high-value prospects, conducting cold outreach, and closing deals through outbound sales tactics.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-12-02",
+      "salary": {
+        "min": 5208,
+        "max": 14250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/cbcc067a0d51187f/",
+      "link": "https://www.piperpiperpiper.com/jobs/cbcc067a0d51187f/"
+    },
+    {
+      "uid": "81863d34df43988d",
+      "title": "account partner - veeva basics",
+      "company": "veeva systems",
+      "description": "You will act as an entrepreneurial Account Partner responsible for generating new business opportunities, winning deals with emerging Biotech and MedTech clients, and managing executive-level relationships while meeting annual sales targets.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "lever",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "GBR"
+      ],
+      "posted": "2026-12-01",
+      "salary": {
+        "min": 5938,
+        "max": 10610,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/81863d34df43988d/",
+      "link": "https://www.piperpiperpiper.com/jobs/81863d34df43988d/"
+    },
+    {
+      "uid": "3df375fe40768f67",
+      "title": "security engineer - incident management",
+      "company": "spotify",
+      "description": "You will investigate security incidents, collaborate with system owners, and coordinate responses while learning from cases to build better tools and workflows.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "lever",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "GBR"
+      ],
+      "posted": "2026-12-01",
+      "salary": {
+        "min": 6250,
+        "max": 7916,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/3df375fe40768f67/",
+      "link": "https://www.piperpiperpiper.com/jobs/3df375fe40768f67/"
+    },
+    {
+      "uid": "9e766e0a79d04ef2",
+      "title": "technical support engineer",
+      "company": "plaid",
+      "description": "You will troubleshoot customer issues using internal tools and documentation while managing support tickets from symptom to resolution, communicating with customers and engineering teams.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "GBR"
+      ],
+      "posted": "2026-12-01",
+      "salary": {
+        "min": 5988,
+        "max": 7089,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/9e766e0a79d04ef2/",
+      "link": "https://www.piperpiperpiper.com/jobs/9e766e0a79d04ef2/"
+    },
+    {
+      "uid": "13ee6092403af149",
+      "title": "customer success manager",
+      "company": "1password",
+      "description": "You will act as a Customer Success Manager to manage a portfolio of customers, drive product adoption, and surface expansion opportunities while maintaining accurate CRM data.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "GBR"
+      ],
+      "posted": "2026-12-01",
+      "salary": {
+        "min": 4896,
+        "max": 6589,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/13ee6092403af149/",
+      "link": "https://www.piperpiperpiper.com/jobs/13ee6092403af149/"
+    },
+    {
+      "uid": "2c631b8210441bef",
+      "title": "emea partner & alliances lead",
+      "company": "launchdarkly",
+      "description": "You will own the EMEA partner strategy, recruit system integrators and hyperscalers like AWS, and drive revenue by building joint business plans with regional sales teams.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "greenhouse",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BIH",
+        "CHE",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDA",
+        "MKD",
+        "MLT",
+        "MNE",
+        "NLD",
+        "NOR",
+        "POL",
+        "PRT",
+        "ROU",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "TUR",
+        "UKR"
+      ],
+      "posted": "2026-12-01",
+      "salary": {
+        "min": 5417,
+        "max": 13610,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/2c631b8210441bef/",
+      "link": "https://www.piperpiperpiper.com/jobs/2c631b8210441bef/"
+    },
+    {
+      "uid": "80c665effb093930",
+      "title": "backend engineer (go), primitives: workflow engine",
+      "company": "gitlab",
+      "description": "You will build and operate Go backend services for the Workflow Engine, designing features from design to production using AI tools while collaborating with remote teams on asynchronous code reviews.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "greenhouse",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "GBR"
+      ],
+      "posted": "2026-12-01",
+      "salary": {
+        "min": 6250,
+        "max": 7916,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/80c665effb093930/",
+      "link": "https://www.piperpiperpiper.com/jobs/80c665effb093930/"
+    },
+    {
       "uid": "86d4072a2928fbb7",
       "title": "fullstack engineer, source code: repository services (ruby)",
       "company": "gitlab",
@@ -206,7 +821,7 @@
       "posted": "2026-11-30",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -300,8 +915,8 @@
       ],
       "posted": "2026-11-30",
       "salary": {
-        "min": 7160,
-        "max": 16728,
+        "min": 7413,
+        "max": 16874,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -417,7 +1032,7 @@
       "posted": "2026-11-30",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -528,7 +1143,7 @@
       ],
       "posted": "2026-11-30",
       "salary": {
-        "min": 3776,
+        "min": 3750,
         "max": 6458,
         "currency": "USD",
         "period": "month",
@@ -660,8 +1275,8 @@
       ],
       "posted": "2026-11-29",
       "salary": {
-        "min": 5000,
-        "max": 10784,
+        "min": 6528,
+        "max": 11319,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -789,6 +1404,33 @@
       "link": "https://www.piperpiperpiper.com/jobs/f45e45dcbb366215/"
     },
     {
+      "uid": "66aa6876474aef21",
+      "title": "engineering productivity engineer",
+      "company": "supabase",
+      "description": "You will own the engineering operations experience from local setup to production deployment by building developer-centric tools such as IDEs, code search, testing, CI/CD, and AI-assisted workflows while optimizing team productivity metrics.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-25",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/66aa6876474aef21/",
+      "link": "https://www.piperpiperpiper.com/jobs/66aa6876474aef21/"
+    },
+    {
       "uid": "8f7d70f647b72eb9",
       "title": "payroll specialist (france)",
       "company": "oyster",
@@ -845,13 +1487,39 @@
       "posted": "2026-11-25",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
       },
       "url": "https://www.alldaycity.com/l/8f7d70f647b72eb9/",
       "link": "https://www.piperpiperpiper.com/jobs/8f7d70f647b72eb9/"
+    },
+    {
+      "uid": "5a67d3ba89e10180",
+      "title": "certificate authority program steward",
+      "company": "mozilla",
+      "description": "You will manage Mozilla's root store by processing trust changes through public review processes while evaluating CA compliance and investigating security incidents.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "greenhouse",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "GBR"
+      ],
+      "posted": "2026-11-25",
+      "salary": {
+        "min": 5914,
+        "max": 7886,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/5a67d3ba89e10180/",
+      "link": "https://www.piperpiperpiper.com/jobs/5a67d3ba89e10180/"
     },
     {
       "uid": "7a87698cdd019dbe",
@@ -872,7 +1540,7 @@
       "posted": "2026-11-24",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -899,13 +1567,118 @@
       "posted": "2026-11-24",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
       },
       "url": "https://www.alldaycity.com/l/4645be908d01696c/",
       "link": "https://www.piperpiperpiper.com/jobs/4645be908d01696c/"
+    },
+    {
+      "uid": "fff21a49258640d6",
+      "title": "senior react full-stack developer",
+      "company": "lemon.io",
+      "description": "You will work as a Senior Node & React developer to build software solutions that improve business processes, manage client relationships, and deliver technical results independently.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "dynamitejobs",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "ARG",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BIH",
+        "BOL",
+        "BRA",
+        "CAN",
+        "CHE",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GTM",
+        "HKG",
+        "HND",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KOR",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDA",
+        "MEX",
+        "MKD",
+        "MLT",
+        "MNE",
+        "MYS",
+        "NIC",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "POL",
+        "PRT",
+        "PRY",
+        "ROU",
+        "SGP",
+        "SLV",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TUR",
+        "TWN",
+        "UKR",
+        "URY",
+        "USA",
+        "VEN",
+        "VNM",
+        "ZAF"
+      ],
+      "posted": "2026-11-24",
+      "salary": {
+        "min": 6250,
+        "max": 14938,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/fff21a49258640d6/",
+      "link": "https://www.piperpiperpiper.com/jobs/fff21a49258640d6/"
     },
     {
       "uid": "7ac25190789aaa61",
@@ -992,7 +1765,7 @@
       "posted": "2026-11-23",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1206,8 +1979,8 @@
       ],
       "posted": "2026-11-23",
       "salary": {
-        "min": 7160,
-        "max": 16728,
+        "min": 7413,
+        "max": 16874,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1261,7 +2034,7 @@
       "posted": "2026-11-23",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1352,8 +2125,8 @@
       ],
       "posted": "2026-11-21",
       "salary": {
-        "min": 7160,
-        "max": 16728,
+        "min": 7413,
+        "max": 16874,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1464,8 +2237,8 @@
       ],
       "posted": "2026-11-21",
       "salary": {
-        "min": 6466,
-        "max": 15600,
+        "min": 5835,
+        "max": 15502,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1591,6 +2364,35 @@
       "link": "https://www.piperpiperpiper.com/jobs/336ac387c19ecb8d/"
     },
     {
+      "uid": "0b96d9f0b7e762c3",
+      "title": "candidate experience specialist, contractor (emea)",
+      "company": "gitlab",
+      "description": "You will act as a Candidate Experience Specialist, coordinating hiring processes with recruiters and managing candidate communications in GitLab's applicant tracking system.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "greenhouse",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "GBR",
+        "IRL",
+        "POL"
+      ],
+      "posted": "2026-11-19",
+      "salary": {
+        "min": 5000,
+        "max": 12081,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/0b96d9f0b7e762c3/",
+      "link": "https://www.piperpiperpiper.com/jobs/0b96d9f0b7e762c3/"
+    },
+    {
       "uid": "69ebddb3576192b7",
       "title": "backend engineer (ruby), ai engineering: ai catalog",
       "company": "gitlab",
@@ -1635,8 +2437,8 @@
       ],
       "posted": "2026-11-16",
       "salary": {
-        "min": 5833,
-        "max": 8750,
+        "min": 5834,
+        "max": 9119,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1919,7 +2721,7 @@
       "posted": "2026-11-12",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2012,7 +2814,7 @@
       "posted": "2026-11-12",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2144,8 +2946,8 @@
       ],
       "posted": "2026-11-11",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2275,7 +3077,7 @@
       "posted": "2026-11-10",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2367,7 +3169,7 @@
       "posted": "2026-11-10",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2459,7 +3261,7 @@
       "posted": "2026-11-08",
       "salary": {
         "min": 7188,
-        "max": 18728,
+        "max": 18792,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2571,7 +3373,7 @@
       "posted": "2026-11-07",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2628,7 +3430,7 @@
       "posted": "2026-11-06",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2681,7 +3483,7 @@
       "posted": "2026-11-05",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2707,8 +3509,8 @@
       ],
       "posted": "2026-11-05",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2735,7 +3537,7 @@
       "posted": "2026-11-05",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2841,8 +3643,8 @@
       ],
       "posted": "2026-11-03",
       "salary": {
-        "min": 5833,
-        "max": 8750,
+        "min": 5834,
+        "max": 9119,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2901,6 +3703,33 @@
       },
       "url": "https://www.alldaycity.com/l/a61fca51c2441cb1/",
       "link": "https://www.piperpiperpiper.com/jobs/a61fca51c2441cb1/"
+    },
+    {
+      "uid": "f1dce596a2270e38",
+      "title": "billing support specialist",
+      "company": "supabase",
+      "description": "You will handle billing inquiries across EMEA, resolve technical payment issues, triage cases, and collaborate with engineering teams to improve support workflows.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-02",
+      "salary": {
+        "min": 5000,
+        "max": 8334,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/f1dce596a2270e38/",
+      "link": "https://www.piperpiperpiper.com/jobs/f1dce596a2270e38/"
     },
     {
       "uid": "92be49756dbe68a0",
@@ -3022,8 +3851,8 @@
       ],
       "posted": "2026-11-01",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3053,7 +3882,7 @@
       "posted": "2026-11-01",
       "salary": {
         "min": 7188,
-        "max": 18728,
+        "max": 18792,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3145,8 +3974,8 @@
       ],
       "posted": "2026-11-01",
       "salary": {
-        "min": 5000,
-        "max": 10784,
+        "min": 6528,
+        "max": 11319,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3172,8 +4001,8 @@
       ],
       "posted": "2026-11-01",
       "salary": {
-        "min": 5833,
-        "max": 8750,
+        "min": 5834,
+        "max": 9119,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3295,8 +4124,8 @@
       ],
       "posted": "2026-11-01",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3360,8 +4189,8 @@
       ],
       "posted": "2026-11-01",
       "salary": {
-        "min": 5000,
-        "max": 10784,
+        "min": 6528,
+        "max": 11319,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3389,7 +4218,7 @@
       "posted": "2026-11-01",
       "salary": {
         "min": 5625,
-        "max": 12292,
+        "max": 12438,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3520,7 +4349,7 @@
       "posted": "2026-11-01",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3685,8 +4514,8 @@
       ],
       "posted": "2026-11-01",
       "salary": {
-        "min": 5214,
-        "max": 14190,
+        "min": 5208,
+        "max": 14250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3740,7 +4569,7 @@
       "posted": "2026-10-31",
       "salary": {
         "min": 7188,
-        "max": 18728,
+        "max": 18792,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3767,7 +4596,7 @@
       "posted": "2026-10-31",
       "salary": {
         "min": 7188,
-        "max": 18728,
+        "max": 18792,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3800,8 +4629,8 @@
       ],
       "posted": "2026-10-31",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3833,8 +4662,8 @@
       ],
       "posted": "2026-10-31",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -3959,7 +4788,7 @@
       "posted": "2026-10-30",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -4024,7 +4853,7 @@
       "posted": "2026-10-30",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -4442,7 +5271,7 @@
       "posted": "2026-10-29",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -4469,7 +5298,7 @@
       "posted": "2026-10-29",
       "salary": {
         "min": 5625,
-        "max": 12292,
+        "max": 12438,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -4598,7 +5427,7 @@
       "posted": "2026-10-29",
       "salary": {
         "min": 5625,
-        "max": 12292,
+        "max": 12438,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -4662,8 +5491,8 @@
       ],
       "posted": "2026-10-29",
       "salary": {
-        "min": 5833,
-        "max": 8750,
+        "min": 5834,
+        "max": 9119,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -4798,7 +5627,7 @@
       ],
       "posted": "2026-10-29",
       "salary": {
-        "min": 3776,
+        "min": 3750,
         "max": 6458,
         "currency": "USD",
         "period": "month",
@@ -4826,7 +5655,7 @@
       "posted": "2026-10-28",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -5016,7 +5845,7 @@
       "posted": "2026-10-27",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -5160,6 +5989,32 @@
       "link": "https://www.piperpiperpiper.com/jobs/f657c356ae296360/"
     },
     {
+      "uid": "f9a148fdcb2bdb14",
+      "title": "kyb operations lead, uk",
+      "company": "ramp",
+      "description": "You will act as a senior UK KYB expert who manually reviews complex customer due diligence cases and makes final first-line decisions while collaborating with partners to resolve escalations.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "GBR"
+      ],
+      "posted": "2026-10-26",
+      "salary": {
+        "min": 10277,
+        "max": 14064,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/f9a148fdcb2bdb14/",
+      "link": "https://www.piperpiperpiper.com/jobs/f9a148fdcb2bdb14/"
+    },
+    {
       "uid": "f9b7d344d0e66460",
       "title": "senior ai solutions engineer",
       "company": "oyster",
@@ -5216,7 +6071,7 @@
       "posted": "2026-10-26",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -5242,8 +6097,8 @@
       ],
       "posted": "2026-10-26",
       "salary": {
-        "min": 5000,
-        "max": 10784,
+        "min": 6528,
+        "max": 11319,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -5375,7 +6230,7 @@
       "posted": "2026-10-26",
       "salary": {
         "min": 5417,
-        "max": 13334,
+        "max": 13610,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -5405,7 +6260,7 @@
       "posted": "2026-10-26",
       "salary": {
         "min": 5000,
-        "max": 12292,
+        "max": 12081,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -5433,7 +6288,7 @@
       "posted": "2026-10-26",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -5464,7 +6319,7 @@
       "posted": "2026-10-26",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -5678,8 +6533,8 @@
       ],
       "posted": "2026-10-23",
       "salary": {
-        "min": 5833,
-        "max": 8750,
+        "min": 5834,
+        "max": 9119,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -5918,7 +6773,7 @@
       "posted": "2026-10-22",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -5972,7 +6827,7 @@
       "posted": "2026-10-21",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -5998,8 +6853,8 @@
       ],
       "posted": "2026-10-21",
       "salary": {
-        "min": 4938,
-        "max": 11562,
+        "min": 5000,
+        "max": 12500,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -6144,8 +6999,8 @@
       ],
       "posted": "2026-10-21",
       "salary": {
-        "min": 5833,
-        "max": 8750,
+        "min": 5834,
+        "max": 9119,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -6356,7 +7211,7 @@
       "posted": "2026-10-21",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -6409,8 +7264,8 @@
       ],
       "posted": "2026-10-21",
       "salary": {
-        "min": 7160,
-        "max": 16728,
+        "min": 7413,
+        "max": 16874,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -6521,7 +7376,7 @@
       "posted": "2026-10-21",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -6586,7 +7441,7 @@
       "posted": "2026-10-20",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -6935,8 +7790,8 @@
       ],
       "posted": "2026-10-20",
       "salary": {
-        "min": 7160,
-        "max": 16728,
+        "min": 7413,
+        "max": 16874,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -7029,7 +7884,7 @@
       "posted": "2026-10-20",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -7120,7 +7975,7 @@
       ],
       "posted": "2026-10-20",
       "salary": {
-        "min": 3776,
+        "min": 3750,
         "max": 6458,
         "currency": "USD",
         "period": "month",
@@ -7318,7 +8173,7 @@
       "posted": "2026-10-19",
       "salary": {
         "min": 5625,
-        "max": 12292,
+        "max": 12438,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -7344,7 +8199,7 @@
       ],
       "posted": "2026-10-19",
       "salary": {
-        "min": 3776,
+        "min": 3750,
         "max": 6458,
         "currency": "USD",
         "period": "month",
@@ -7371,8 +8226,8 @@
       ],
       "posted": "2026-10-19",
       "salary": {
-        "min": 4938,
-        "max": 11562,
+        "min": 5000,
+        "max": 12500,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -7464,8 +8319,8 @@
       ],
       "posted": "2026-10-18",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -7657,8 +8512,8 @@
       ],
       "posted": "2026-10-18",
       "salary": {
-        "min": 4938,
-        "max": 11562,
+        "min": 5000,
+        "max": 12500,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -7774,8 +8629,8 @@
       ],
       "posted": "2026-10-18",
       "salary": {
-        "min": 4938,
-        "max": 11562,
+        "min": 5000,
+        "max": 12500,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -7801,8 +8656,8 @@
       ],
       "posted": "2026-10-18",
       "salary": {
-        "min": 4938,
-        "max": 11562,
+        "min": 5000,
+        "max": 12500,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -8086,8 +8941,8 @@
       ],
       "posted": "2026-10-14",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -8151,8 +9006,8 @@
       ],
       "posted": "2026-10-14",
       "salary": {
-        "min": 5833,
-        "max": 8750,
+        "min": 5834,
+        "max": 9119,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -8191,7 +9046,7 @@
       "uid": "d4b6ea3c748dab36",
       "title": "account director (dach)",
       "company": "snyk",
-      "description": "You will own the end-to-end sales cycle for Enterprise customers in cybersecurity and DevOps, building complex account plans with multiple business lines while collaborating cross-functionally with leadership and partners.",
+      "description": "You will own the end-to-end sales cycle for Enterprise customers in cybersecurity, including prospecting, selling, and retaining clients while collaborating with senior leaders across engineering and security teams.",
       "type": "job",
       "hub": "global",
       "tier": "discovered",
@@ -8205,8 +9060,8 @@
       ],
       "posted": "2026-10-13",
       "salary": {
-        "min": 20086,
-        "max": 25080,
+        "min": 19581,
+        "max": 24449,
         "currency": "USD",
         "period": "month"
       },
@@ -8287,7 +9142,7 @@
       "posted": "2026-10-11",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -8314,7 +9169,7 @@
       "posted": "2026-10-11",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -8367,8 +9222,8 @@
       ],
       "posted": "2026-10-09",
       "salary": {
-        "min": 5833,
-        "max": 8750,
+        "min": 5834,
+        "max": 9119,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -8632,7 +9487,7 @@
       "posted": "2026-10-08",
       "salary": {
         "min": 5000,
-        "max": 12292,
+        "max": 12081,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -8697,7 +9552,7 @@
       "posted": "2026-10-08",
       "salary": {
         "min": 5625,
-        "max": 12292,
+        "max": 12438,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -8805,7 +9660,7 @@
       "posted": "2026-10-07",
       "salary": {
         "min": 7188,
-        "max": 18728,
+        "max": 18792,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -8832,7 +9687,7 @@
       "posted": "2026-10-07",
       "salary": {
         "min": 7188,
-        "max": 18728,
+        "max": 18792,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -8914,7 +9769,7 @@
       "posted": "2026-10-06",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -9070,7 +9925,7 @@
       "posted": "2026-10-06",
       "salary": {
         "min": 7188,
-        "max": 18728,
+        "max": 18792,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -9079,10 +9934,37 @@
       "link": "https://www.piperpiperpiper.com/jobs/b1350234268f3298/"
     },
     {
+      "uid": "f2d2144b26cee7ae",
+      "title": "gtm strategy & operations",
+      "company": "benchling",
+      "description": "You will lead global sales operations for EMEA, managing annual planning, capacity modeling, and forecasting while driving the adoption of AI tools within the GTM team.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "GBR"
+      ],
+      "posted": "2026-10-06",
+      "salary": {
+        "min": 4584,
+        "max": 12170,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/f2d2144b26cee7ae/",
+      "link": "https://www.piperpiperpiper.com/jobs/f2d2144b26cee7ae/"
+    },
+    {
       "uid": "84099baeb2c4941f",
       "title": "dubbing specialist (freelance)",
       "company": "elevenlabs",
-      "description": "You will optimize translations for dubbed content, produce natural-sounding audio using AI tools, and collaborate with engineering teams on edits while working remotely.",
+      "description": "You will optimize translations for dubbed content, produce natural-sounding audio using ElevenLabs tools, and collaborate with engineering teams on edits.",
       "type": "job",
       "hub": "global",
       "tier": "discovered",
@@ -9104,33 +9986,6 @@
       },
       "url": "https://www.alldaycity.com/l/84099baeb2c4941f/",
       "link": "https://www.piperpiperpiper.com/jobs/84099baeb2c4941f/"
-    },
-    {
-      "uid": "f2d2144b26cee7ae",
-      "title": "gtm strategy & operations",
-      "company": "benchling",
-      "description": "You will lead global sales operations for EMEA, managing annual planning, capacity modeling, and forecasting while driving the adoption of AI tools within the GTM team.",
-      "type": "job",
-      "hub": "global",
-      "tier": "discovered",
-      "verified": false,
-      "source": "ashby",
-      "reach": [
-        "worldwide"
-      ],
-      "open": [
-        "GBR"
-      ],
-      "posted": "2026-10-06",
-      "salary": {
-        "min": 4584,
-        "max": 12084,
-        "currency": "USD",
-        "period": "month",
-        "estimated": true
-      },
-      "url": "https://www.alldaycity.com/l/f2d2144b26cee7ae/",
-      "link": "https://www.piperpiperpiper.com/jobs/f2d2144b26cee7ae/"
     },
     {
       "uid": "7dee76967b828f97",
@@ -9178,7 +10033,7 @@
       "posted": "2026-10-05",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -9187,416 +10042,151 @@
       "link": "https://www.piperpiperpiper.com/jobs/51c6cddc9f74b6d7/"
     },
     {
-      "uid": "8651b9da54eed2b1",
-      "title": "freelance writer",
-      "company": "iapwe",
-      "description": "You will draft content for various topics while collaborating with an editorial team, ensuring timely responses to requests and maintaining deadlines using Microsoft Word.",
-      "type": "job",
-      "hub": "global",
+      "uid": "e7d7e542e4648cc6",
+      "title": "studio, south kensington, SW7",
+      "description": "furnished, minimum stay 1 month",
+      "type": "property",
+      "hub": "canary-wharf",
       "tier": "discovered",
       "verified": false,
-      "source": "remotive",
+      "source": "spotahome",
       "reach": [
-        "worldwide"
+        "london"
       ],
-      "open": [
-        "worldwide"
-      ],
-      "posted": "2026-10-04",
+      "posted": "2026-12-03",
       "salary": {
-        "min": 8667,
-        "max": 13000,
-        "currency": "USD",
-        "period": "month"
+        "min": null,
+        "max": null,
+        "raw": "$5,008 / month (≈£3,858)"
       },
-      "url": "https://www.alldaycity.com/l/8651b9da54eed2b1/",
-      "link": "https://www.piperpiperpiper.com/jobs/8651b9da54eed2b1/"
+      "url": "https://www.alldaycity.com/l/e7d7e542e4648cc6/",
+      "link": "https://www.spotahome.com/london/for-rent:studios/642013"
     },
     {
-      "uid": "b18518d4b0e9e9cf",
-      "title": "staff technical program manager, machine learning",
-      "company": "cohere",
-      "description": "You will act as a Technical Program Manager, establishing foundational processes for Generative Modeling teams while scaling operational capacity across complex programs.",
-      "type": "job",
-      "hub": "global",
+      "uid": "e40ccb5365939027",
+      "title": "studio, south kensington, SW7",
+      "description": "furnished, minimum stay 1 month",
+      "type": "property",
+      "hub": "canary-wharf",
       "tier": "discovered",
       "verified": false,
-      "source": "ashby",
+      "source": "spotahome",
       "reach": [
-        "worldwide"
+        "london"
       ],
-      "open": [
-        "GBR"
-      ],
-      "posted": "2026-10-03",
+      "posted": "2026-12-03",
       "salary": {
-        "min": 5000,
-        "max": 10784,
-        "currency": "USD",
-        "period": "month",
-        "estimated": true
+        "min": null,
+        "max": null,
+        "raw": "$5,008 / month (≈£3,858)"
       },
-      "url": "https://www.alldaycity.com/l/b18518d4b0e9e9cf/",
-      "link": "https://www.piperpiperpiper.com/jobs/b18518d4b0e9e9cf/"
+      "url": "https://www.alldaycity.com/l/e40ccb5365939027/",
+      "link": "https://www.spotahome.com/london/for-rent:studios/642048"
     },
     {
-      "uid": "35c21f46dedc74ed",
-      "title": "freelance copywriter",
-      "company": "coalition technologies",
-      "description": "You will create SEO-driven content such as category pages, product descriptions, blog posts, and landing pages while researching client-specific guidelines and adapting to different brand voices.",
-      "type": "job",
-      "hub": "global",
+      "uid": "e1b0e1a27c03fbf1",
+      "title": "studio, south kensington, SW7",
+      "description": "furnished, minimum stay 1 month",
+      "type": "property",
+      "hub": "canary-wharf",
       "tier": "discovered",
       "verified": false,
-      "source": "remotive",
+      "source": "spotahome",
       "reach": [
-        "worldwide"
+        "london"
       ],
-      "open": [
-        "worldwide"
-      ],
-      "posted": "2026-10-02",
+      "posted": "2026-12-03",
       "salary": {
-        "min": 1667,
-        "max": 2917,
-        "currency": "USD",
-        "period": "month"
+        "min": null,
+        "max": null,
+        "raw": "$5,639 / month (≈£4,344)"
       },
-      "url": "https://www.alldaycity.com/l/35c21f46dedc74ed/",
-      "link": "https://www.piperpiperpiper.com/jobs/35c21f46dedc74ed/"
+      "url": "https://www.alldaycity.com/l/e1b0e1a27c03fbf1/",
+      "link": "https://www.spotahome.com/london/for-rent:studios/642047"
     },
     {
-      "uid": "0b9f35dc334cb9ec",
-      "title": "senior react full-stack developer",
-      "company": "lemon.io",
-      "description": "You will act as a Senior Developer handling commercial projects for clients who have technical backgrounds, focusing on React.js, Python, or other specified technologies.",
-      "type": "job",
-      "hub": "global",
+      "uid": "dab0339cdf2327b2",
+      "title": "room, grove, KT2",
+      "description": "furnished, minimum stay 1 month",
+      "type": "property",
+      "hub": "canary-wharf",
       "tier": "discovered",
       "verified": false,
-      "source": "remotive",
+      "source": "spotahome",
       "reach": [
-        "worldwide"
+        "london"
       ],
-      "open": [
-        "ALB",
-        "AUS",
-        "AUT",
-        "BEL",
-        "BGD",
-        "BGR",
-        "BIH",
-        "CAN",
-        "CHE",
-        "CHN",
-        "CYP",
-        "CZE",
-        "DEU",
-        "DNK",
-        "ESP",
-        "EST",
-        "FIN",
-        "FRA",
-        "GBR",
-        "GRC",
-        "HKG",
-        "HRV",
-        "HUN",
-        "IDN",
-        "IND",
-        "IRL",
-        "ISL",
-        "ITA",
-        "JPN",
-        "KOR",
-        "LKA",
-        "LTU",
-        "LUX",
-        "LVA",
-        "MDA",
-        "MKD",
-        "MLT",
-        "MNE",
-        "MYS",
-        "NLD",
-        "NOR",
-        "NPL",
-        "NZL",
-        "PAK",
-        "PHL",
-        "POL",
-        "PRT",
-        "ROU",
-        "SGP",
-        "SRB",
-        "SVK",
-        "SVN",
-        "SWE",
-        "THA",
-        "TUR",
-        "TWN",
-        "UKR",
-        "USA",
-        "VNM"
-      ],
-      "posted": "2026-10-02",
+      "posted": "2026-12-03",
       "salary": {
-        "min": 6250,
-        "max": 14584,
-        "currency": "USD",
-        "period": "month",
-        "estimated": true
+        "min": null,
+        "max": null,
+        "raw": "$1,268 / month (≈£977)"
       },
-      "url": "https://www.alldaycity.com/l/0b9f35dc334cb9ec/",
-      "link": "https://www.piperpiperpiper.com/jobs/0b9f35dc334cb9ec/"
+      "url": "https://www.alldaycity.com/l/dab0339cdf2327b2/",
+      "link": "https://www.spotahome.com/london/for-rent:rooms/1765509"
     },
     {
-      "uid": "d20ea99d18717280",
-      "title": "sr. motion designer",
-      "company": "zapier",
-      "description": "You will create animated motion designs for product explainers, social media clips, and event materials by translating UI frames into polished video assets. You will establish a consistent motion language and build reusable component libraries to streamline production without requiring Brand Studio on every project.",
-      "type": "job",
-      "hub": "global",
+      "uid": "92c87591f6fcf62c",
+      "title": "studio, south kensington, SW7",
+      "description": "furnished, minimum stay 1 month",
+      "type": "property",
+      "hub": "canary-wharf",
       "tier": "discovered",
       "verified": false,
-      "source": "ashby",
+      "source": "spotahome",
       "reach": [
-        "worldwide"
+        "london"
       ],
-      "open": [
-        "ALB",
-        "AUT",
-        "BEL",
-        "BGR",
-        "BIH",
-        "CHE",
-        "CYP",
-        "CZE",
-        "DEU",
-        "DNK",
-        "ESP",
-        "EST",
-        "FIN",
-        "FRA",
-        "GBR",
-        "GRC",
-        "HRV",
-        "HUN",
-        "IRL",
-        "ISL",
-        "ITA",
-        "LTU",
-        "LUX",
-        "LVA",
-        "MDA",
-        "MKD",
-        "MLT",
-        "MNE",
-        "NLD",
-        "NOR",
-        "POL",
-        "PRT",
-        "ROU",
-        "SRB",
-        "SVK",
-        "SVN",
-        "SWE",
-        "TUR",
-        "UKR"
-      ],
-      "posted": "2026-10-02",
+      "posted": "2026-12-03",
       "salary": {
-        "min": 8684,
-        "max": 13035,
-        "currency": "USD",
-        "period": "month"
+        "min": null,
+        "max": null,
+        "raw": "$5,639 / month (≈£4,344)"
       },
-      "url": "https://www.alldaycity.com/l/d20ea99d18717280/",
-      "link": "https://www.piperpiperpiper.com/jobs/d20ea99d18717280/"
+      "url": "https://www.alldaycity.com/l/92c87591f6fcf62c/",
+      "link": "https://www.spotahome.com/london/for-rent:studios/642012"
     },
     {
-      "uid": "a46b85aa084847d3",
-      "title": "senior director, product (employer of record)",
-      "company": "oyster",
-      "description": "You will own the product vision and strategy for Oyster's Employer of Record offering, managing end-to-end execution from onboarding through benefits and offboarding while leading cross-functional teams to build AI-first workflows.",
-      "type": "job",
-      "hub": "global",
+      "uid": "857339caa8cd9a42",
+      "title": "studio, south kensington, SW7",
+      "description": "furnished, minimum stay 1 month",
+      "type": "property",
+      "hub": "canary-wharf",
       "tier": "discovered",
       "verified": false,
-      "source": "ashby",
+      "source": "spotahome",
       "reach": [
-        "worldwide"
+        "london"
       ],
-      "open": [
-        "ALB",
-        "AUT",
-        "BEL",
-        "BGR",
-        "BIH",
-        "CHE",
-        "CYP",
-        "CZE",
-        "DEU",
-        "DNK",
-        "ESP",
-        "EST",
-        "FIN",
-        "FRA",
-        "GBR",
-        "GRC",
-        "HRV",
-        "HUN",
-        "IRL",
-        "ISL",
-        "ITA",
-        "LTU",
-        "LUX",
-        "LVA",
-        "MDA",
-        "MKD",
-        "MLT",
-        "MNE",
-        "NLD",
-        "NOR",
-        "POL",
-        "PRT",
-        "ROU",
-        "SRB",
-        "SVK",
-        "SVN",
-        "SWE",
-        "TUR",
-        "UKR"
-      ],
-      "posted": "2026-10-02",
+      "posted": "2026-12-03",
       "salary": {
-        "min": 7188,
-        "max": 18728,
-        "currency": "USD",
-        "period": "month",
-        "estimated": true
+        "min": null,
+        "max": null,
+        "raw": "$5,639 / month (≈£4,344)"
       },
-      "url": "https://www.alldaycity.com/l/a46b85aa084847d3/",
-      "link": "https://www.piperpiperpiper.com/jobs/a46b85aa084847d3/"
+      "url": "https://www.alldaycity.com/l/857339caa8cd9a42/",
+      "link": "https://www.spotahome.com/london/for-rent:studios/642049"
     },
     {
-      "uid": "e2b29c2d34a72acc",
-      "title": "strategic account executive (nordics)",
-      "company": "benchling",
-      "description": "You will act as a Strategic Account Executive, driving new business through pipeline generation, managing complex sales cycles, and collaborating with internal teams to ensure successful revenue outcomes.",
-      "type": "job",
-      "hub": "global",
+      "uid": "8337af70325eeacc",
+      "title": "studio, south kensington, SW7",
+      "description": "furnished, minimum stay 1 month",
+      "type": "property",
+      "hub": "canary-wharf",
       "tier": "discovered",
       "verified": false,
-      "source": "ashby",
+      "source": "spotahome",
       "reach": [
-        "worldwide"
+        "london"
       ],
-      "open": [
-        "GBR"
-      ],
-      "posted": "2026-10-02",
+      "posted": "2026-12-03",
       "salary": {
-        "min": 5938,
-        "max": 10610,
-        "currency": "USD",
-        "period": "month",
-        "estimated": true
+        "min": null,
+        "max": null,
+        "raw": "$5,639 / month (≈£4,344)"
       },
-      "url": "https://www.alldaycity.com/l/e2b29c2d34a72acc/",
-      "link": "https://www.piperpiperpiper.com/jobs/e2b29c2d34a72acc/"
-    },
-    {
-      "uid": "2b5175af4a765877",
-      "title": "presales engineer",
-      "company": "twilio",
-      "description": "You will partner with account executives to execute pre-sales activities such as opportunity qualification and technical presentations. You will lead the sale of complex products by demonstrating capabilities and guiding customers through their technical needs.",
-      "type": "job",
-      "hub": "global",
-      "tier": "discovered",
-      "verified": false,
-      "source": "greenhouse",
-      "reach": [
-        "worldwide"
-      ],
-      "open": [
-        "GBR"
-      ],
-      "posted": "2026-10-02",
-      "salary": {
-        "min": 6250,
-        "max": 7916,
-        "currency": "USD",
-        "period": "month",
-        "estimated": true
-      },
-      "url": "https://www.alldaycity.com/l/2b5175af4a765877/",
-      "link": "https://www.piperpiperpiper.com/jobs/2b5175af4a765877/"
-    },
-    {
-      "uid": "133214de7c2b749c",
-      "title": "software engineer, developer tools",
-      "company": "resend",
-      "description": "You will build and maintain backend services supporting SDKs, CLI, and MCP integrations while collaborating with product teams to define API contracts.",
-      "type": "job",
-      "hub": "global",
-      "tier": "discovered",
-      "verified": false,
-      "source": "ashby",
-      "reach": [
-        "worldwide"
-      ],
-      "open": [
-        "ALB",
-        "AUT",
-        "BEL",
-        "BGR",
-        "BIH",
-        "CHE",
-        "CYP",
-        "CZE",
-        "DEU",
-        "DNK",
-        "ESP",
-        "EST",
-        "FIN",
-        "FRA",
-        "GBR",
-        "GRC",
-        "HRV",
-        "HUN",
-        "IRL",
-        "ISL",
-        "ITA",
-        "LTU",
-        "LUX",
-        "LVA",
-        "MDA",
-        "MKD",
-        "MLT",
-        "MNE",
-        "NLD",
-        "NOR",
-        "POL",
-        "PRT",
-        "ROU",
-        "SRB",
-        "SVK",
-        "SVN",
-        "SWE",
-        "TUR",
-        "UKR"
-      ],
-      "posted": "2026-10-01",
-      "salary": {
-        "min": 6250,
-        "max": 7916,
-        "currency": "USD",
-        "period": "month",
-        "estimated": true
-      },
-      "url": "https://www.alldaycity.com/l/133214de7c2b749c/",
-      "link": "https://www.piperpiperpiper.com/jobs/133214de7c2b749c/"
+      "url": "https://www.alldaycity.com/l/8337af70325eeacc/",
+      "link": "https://www.spotahome.com/london/for-rent:studios/642011"
     },
     {
       "uid": "c5d34cbbf73ed4cc",
@@ -9614,7 +10204,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,426 / month (≈£3,373)"
+        "raw": "$4,379 / month (≈£3,373)"
       },
       "url": "https://www.alldaycity.com/l/c5d34cbbf73ed4cc/",
       "link": "https://www.spotahome.com/london/for-rent:studios/642051"
@@ -9635,7 +10225,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$6,167 / month (≈£4,700)"
+        "raw": "$6,102 / month (≈£4,700)"
       },
       "url": "https://www.alldaycity.com/l/c39e1f0d2cea7a5a/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/957419"
@@ -9656,7 +10246,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,805 / month (≈£2,900)"
+        "raw": "$3,765 / month (≈£2,900)"
       },
       "url": "https://www.alldaycity.com/l/8a6c212398afdd82/",
       "link": "https://www.spotahome.com/london/for-rent:studios/1307474"
@@ -9677,7 +10267,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,970 / month (≈£4,550)"
+        "raw": "$5,907 / month (≈£4,550)"
       },
       "url": "https://www.alldaycity.com/l/6daee97ebe5c5c74/",
       "link": "https://www.spotahome.com/london/for-rent:studios/404977"
@@ -9698,7 +10288,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,364 / month (≈£4,088)"
+        "raw": "$5,307 / month (≈£4,088)"
       },
       "url": "https://www.alldaycity.com/l/25db0ec80951a0ce/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/987928"
@@ -9719,7 +10309,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,966 / month (≈£3,785)"
+        "raw": "$4,914 / month (≈£3,785)"
       },
       "url": "https://www.alldaycity.com/l/0eb5e0fc544ba309/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1198797"
@@ -9740,7 +10330,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$6,201 / month (≈£4,726)"
+        "raw": "$6,135 / month (≈£4,726)"
       },
       "url": "https://www.alldaycity.com/l/fdd0d91d8d751f7a/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1502904"
@@ -9761,7 +10351,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,426 / month (≈£3,373)"
+        "raw": "$4,379 / month (≈£3,373)"
       },
       "url": "https://www.alldaycity.com/l/fd5c5087fc43e371/",
       "link": "https://www.spotahome.com/london/for-rent:studios/1285263"
@@ -9782,7 +10372,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$7,925 / month (≈£6,040)"
+        "raw": "$7,841 / month (≈£6,040)"
       },
       "url": "https://www.alldaycity.com/l/b11d308f0566f562/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1481340"
@@ -9803,7 +10393,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,640 / month (≈£1,250)"
+        "raw": "$1,623 / month (≈£1,250)"
       },
       "url": "https://www.alldaycity.com/l/9772634ea4d1f06d/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/926674"
@@ -9824,7 +10414,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,105 / month (≈£842)"
+        "raw": "$1,093 / month (≈£842)"
       },
       "url": "https://www.alldaycity.com/l/47bbc51d545cd244/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/636213"
@@ -9845,7 +10435,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,608 / month (≈£2,750)"
+        "raw": "$3,570 / month (≈£2,750)"
       },
       "url": "https://www.alldaycity.com/l/1b3e378bad074335/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/420083"
@@ -9866,7 +10456,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$6,351 / month (≈£4,840)"
+        "raw": "$6,283 / month (≈£4,840)"
       },
       "url": "https://www.alldaycity.com/l/f5cd129303d2f80f/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1750027"
@@ -9887,7 +10477,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,102 / month (≈£840)"
+        "raw": "$1,090 / month (≈£840)"
       },
       "url": "https://www.alldaycity.com/l/f455f34ec3770a08/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/273148"
@@ -9908,7 +10498,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,366 / month (≈£1,041)"
+        "raw": "$1,351 / month (≈£1,041)"
       },
       "url": "https://www.alldaycity.com/l/cb38cca2b11c5c43/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/1748664"
@@ -9929,7 +10519,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,142 / month (≈£870)"
+        "raw": "$1,129 / month (≈£870)"
       },
       "url": "https://www.alldaycity.com/l/c94bf10da0701a6c/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/273149"
@@ -9950,7 +10540,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,981 / month (≈£3,796)"
+        "raw": "$4,928 / month (≈£3,796)"
       },
       "url": "https://www.alldaycity.com/l/3a8149aeafed3226/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1748643"
@@ -9971,7 +10561,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,837 / month (≈£1,400)"
+        "raw": "$1,817 / month (≈£1,400)"
       },
       "url": "https://www.alldaycity.com/l/27bbb9a0de2673d6/",
       "link": "https://www.spotahome.com/london/for-rent:studios/1214619"
@@ -9992,7 +10582,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,089 / month (≈£830)"
+        "raw": "$1,078 / month (≈£830)"
       },
       "url": "https://www.alldaycity.com/l/0e3fcc7e44d26ffb/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/273147"
@@ -10013,7 +10603,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,207 / month (≈£920)"
+        "raw": "$1,194 / month (≈£920)"
       },
       "url": "https://www.alldaycity.com/l/ee02f0b94b0c4156/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/319914"
@@ -10034,7 +10624,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,181 / month (≈£900)"
+        "raw": "$1,168 / month (≈£900)"
       },
       "url": "https://www.alldaycity.com/l/dfbb149c9305c270/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-walnut-gardens-e15/3090064"
@@ -10055,7 +10645,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,338 / month (≈£1,020)"
+        "raw": "$1,324 / month (≈£1,020)"
       },
       "url": "https://www.alldaycity.com/l/c38db382e099d01c/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/319912"
@@ -10076,7 +10666,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$905 / month (≈£690)"
+        "raw": "$896 / month (≈£690)"
       },
       "url": "https://www.alldaycity.com/l/be436e4134990ad9/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-white-hart-lane-n17/3090057"
@@ -10097,7 +10687,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,247 / month (≈£950)"
+        "raw": "$1,233 / month (≈£950)"
       },
       "url": "https://www.alldaycity.com/l/bd151e6052ad30b2/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/319911"
@@ -10118,7 +10708,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,362 / month (≈£1,800)"
+        "raw": "$2,337 / month (≈£1,800)"
       },
       "url": "https://www.alldaycity.com/l/b13440835269afad/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/studio-flat-philbeach-gardens-sw5/3090060"
@@ -10139,7 +10729,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,241 / month (≈£2,470)"
+        "raw": "$3,207 / month (≈£2,470)"
       },
       "url": "https://www.alldaycity.com/l/93bb013c9deec865/",
       "link": "https://www.theblueground.com/p/furnished-apartments/lon-1315679p"
@@ -10160,7 +10750,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$6,134 / month (≈£4,675)"
+        "raw": "$6,069 / month (≈£4,675)"
       },
       "url": "https://www.alldaycity.com/l/82c728ee00ba8cd6/",
       "link": "https://www.spotahome.com/london/for-rent:studios/971469"
@@ -10181,7 +10771,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,083 / month (≈£825)"
+        "raw": "$1,071 / month (≈£825)"
       },
       "url": "https://www.alldaycity.com/l/7dbb68782ec84ee3/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-lordship-lane-n17/3090061"
@@ -10202,7 +10792,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,083 / month (≈£825)"
+        "raw": "$1,071 / month (≈£825)"
       },
       "url": "https://www.alldaycity.com/l/7d89ca68be9d5083/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-brantwood-road-n17/3090053"
@@ -10223,7 +10813,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$6,428 / month (≈£4,899)"
+        "raw": "$6,360 / month (≈£4,899)"
       },
       "url": "https://www.alldaycity.com/l/7c94df45bd07090d/",
       "link": "https://www.theblueground.com/p/furnished-apartments/lon-1633859p"
@@ -10244,7 +10834,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,559 / month (≈£1,950)"
+        "raw": "$2,531 / month (≈£1,950)"
       },
       "url": "https://www.alldaycity.com/l/69d10ae5487085f9/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-glencar-court-se19/3090046"
@@ -10265,7 +10855,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,296 / month (≈£4,036)"
+        "raw": "$5,240 / month (≈£4,036)"
       },
       "url": "https://www.alldaycity.com/l/47e53a1c59784958/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/320439"
@@ -10286,7 +10876,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,115 / month (≈£850)"
+        "raw": "$1,103 / month (≈£850)"
       },
       "url": "https://www.alldaycity.com/l/4614124abe57f949/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-lowden-road-n9/3090058"
@@ -10307,7 +10897,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,155 / month (≈£880)"
+        "raw": "$1,142 / month (≈£880)"
       },
       "url": "https://www.alldaycity.com/l/3a2a539e9d425838/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/319913"
@@ -10328,7 +10918,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$905 / month (≈£690)"
+        "raw": "$896 / month (≈£690)"
       },
       "url": "https://www.alldaycity.com/l/1d7b7cbfbcd3fc16/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-wellington-road-e6/3090063"
@@ -10349,7 +10939,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,851 / month (≈£3,697)"
+        "raw": "$4,799 / month (≈£3,697)"
       },
       "url": "https://www.alldaycity.com/l/0f8729ba7fa491ac/",
       "link": "https://www.theblueground.com/p/furnished-apartments/lon-1606627p"
@@ -10370,7 +10960,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,181 / month (≈£900)"
+        "raw": "$1,168 / month (≈£900)"
       },
       "url": "https://www.alldaycity.com/l/0e1751689c894074/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-walnut-gardens-e15/3090045"
@@ -10391,7 +10981,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,119 / month (≈£2,377)"
+        "raw": "$3,086 / month (≈£2,377)"
       },
       "url": "https://www.alldaycity.com/l/06455742d48f1313/",
       "link": "https://www.theblueground.com/p/furnished-apartments/lon-1315688p"
@@ -10412,7 +11002,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$905 / month (≈£690)"
+        "raw": "$896 / month (≈£690)"
       },
       "url": "https://www.alldaycity.com/l/0539cbfa49178eed/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-wellington-road-e6/3090039"
@@ -10433,7 +11023,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,899 / month (≈£4,496)"
+        "raw": "$5,837 / month (≈£4,496)"
       },
       "url": "https://www.alldaycity.com/l/f54eac5faa35e967/",
       "link": "https://www.theblueground.com/p/furnished-apartments/lon-1591335p"
@@ -10454,7 +11044,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$7,624 / month (≈£5,810)"
+        "raw": "$7,543 / month (≈£5,810)"
       },
       "url": "https://www.alldaycity.com/l/c02c1ca42465a407/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1002799"
@@ -10475,7 +11065,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,706 / month (≈£1,300)"
+        "raw": "$1,688 / month (≈£1,300)"
       },
       "url": "https://www.alldaycity.com/l/bb6a86220f7640f2/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/1-bed-flat-knighton-park-road-se26/261027"
@@ -10496,7 +11086,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,233 / month (≈£940)"
+        "raw": "$1,220 / month (≈£940)"
       },
       "url": "https://www.alldaycity.com/l/b9082ddeee4b97b6/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/303916"
@@ -10517,7 +11107,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$7,086 / month (≈£5,400)"
+        "raw": "$7,010 / month (≈£5,400)"
       },
       "url": "https://www.alldaycity.com/l/b2f0504417bd4dfd/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/3-bed-flat-viscount-house-nw10/54781"
@@ -10538,7 +11128,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,274 / month (≈£2,495)"
+        "raw": "$3,239 / month (≈£2,495)"
       },
       "url": "https://www.alldaycity.com/l/a90fd820794d4ac8/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/3-bed-terraced-house-northcott-avenue-n22/157290"
@@ -10559,7 +11149,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,602 / month (≈£2,745)"
+        "raw": "$3,564 / month (≈£2,745)"
       },
       "url": "https://www.alldaycity.com/l/91c477ecbaf1a10f/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-hoxton-st-n1/187385"
@@ -10580,7 +11170,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$9,993 / month (≈£7,616)"
+        "raw": "$9,887 / month (≈£7,616)"
       },
       "url": "https://www.alldaycity.com/l/8e8d3073198b6005/",
       "link": "https://www.theblueground.com/p/furnished-apartments/lon-1513628p"
@@ -10601,7 +11191,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,050 / month (≈£800)"
+        "raw": "$1,039 / month (≈£800)"
       },
       "url": "https://www.alldaycity.com/l/82a5e3858c724e65/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-rainham-road-south-dagenham-rm10/38258"
@@ -10622,7 +11212,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,450 / month (≈£2,629)"
+        "raw": "$3,413 / month (≈£2,629)"
       },
       "url": "https://www.alldaycity.com/l/7acd8fb7b48e3b7a/",
       "link": "https://www.theblueground.com/p/furnished-apartments/lon-1583652p"
@@ -10643,7 +11233,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,524 / month (≈£4,210)"
+        "raw": "$5,465 / month (≈£4,210)"
       },
       "url": "https://www.alldaycity.com/l/7a06f4636a1e703d/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1002534"
@@ -10664,7 +11254,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,274 / month (≈£1,733)"
+        "raw": "$2,250 / month (≈£1,733)"
       },
       "url": "https://www.alldaycity.com/l/7407ab44a4fa8291/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/1-bed-flat-st-marks-road-w7/260257"
@@ -10685,7 +11275,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,415 / month (≈£3,365)"
+        "raw": "$4,368 / month (≈£3,365)"
       },
       "url": "https://www.alldaycity.com/l/6b520d64bfedf90c/",
       "link": "https://www.theblueground.com/p/furnished-apartments/lon-1574081p"
@@ -10706,7 +11296,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$7,296 / month (≈£5,560)"
+        "raw": "$7,218 / month (≈£5,560)"
       },
       "url": "https://www.alldaycity.com/l/6a917ff9ced69dca/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1002922"
@@ -10727,7 +11317,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,362 / month (≈£1,800)"
+        "raw": "$2,337 / month (≈£1,800)"
       },
       "url": "https://www.alldaycity.com/l/5a14171a9d981b1e/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-maisonette-meadowview-road-se6/153397"
@@ -10748,7 +11338,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,306 / month (≈£995)"
+        "raw": "$1,292 / month (≈£995)"
       },
       "url": "https://www.alldaycity.com/l/427c57700ba20a82/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-charlton-road-se3/119851"
@@ -10769,7 +11359,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,593 / month (≈£3,500)"
+        "raw": "$4,544 / month (≈£3,500)"
       },
       "url": "https://www.alldaycity.com/l/3e64450f2c976dfb/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1017893"
@@ -10790,7 +11380,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$17,332 / month (≈£13,209)"
+        "raw": "$17,148 / month (≈£13,209)"
       },
       "url": "https://www.alldaycity.com/l/3864b92744abc545/",
       "link": "https://www.theblueground.com/p/furnished-apartments/lon-1548258p"
@@ -10811,7 +11401,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,952 / month (≈£2,250)"
+        "raw": "$2,921 / month (≈£2,250)"
       },
       "url": "https://www.alldaycity.com/l/371e67c0ceaa1052/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-maisonette-avenue-road-w3/325176"
@@ -10832,7 +11422,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,603 / month (≈£4,270)"
+        "raw": "$5,543 / month (≈£4,270)"
       },
       "url": "https://www.alldaycity.com/l/36851c492e84984f/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1002507"
@@ -10853,7 +11443,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,220 / month (≈£930)"
+        "raw": "$1,207 / month (≈£930)"
       },
       "url": "https://www.alldaycity.com/l/2684070f335524e4/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/303919"
@@ -10874,7 +11464,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,805 / month (≈£2,900)"
+        "raw": "$3,765 / month (≈£2,900)"
       },
       "url": "https://www.alldaycity.com/l/fc30bef5a85cf5a1/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/227542"
@@ -10895,7 +11485,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,034 / month (≈£1,550)"
+        "raw": "$2,012 / month (≈£1,550)"
       },
       "url": "https://www.alldaycity.com/l/f8c60f1446a054d2/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-flat-clerkenwell-road-ec1r/3087759"
@@ -10916,7 +11506,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,483 / month (≈£1,130)"
+        "raw": "$1,467 / month (≈£1,130)"
       },
       "url": "https://www.alldaycity.com/l/f5af4048356675fc/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-agamemnon-road-nw6/3087812"
@@ -10937,7 +11527,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,378 / month (≈£1,050)"
+        "raw": "$1,363 / month (≈£1,050)"
       },
       "url": "https://www.alldaycity.com/l/f41f1bb769481063/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/studio-flat-stamford-hill-n16/3087796"
@@ -10958,7 +11548,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,771 / month (≈£1,350)"
+        "raw": "$1,753 / month (≈£1,350)"
       },
       "url": "https://www.alldaycity.com/l/f392cd0d23240956/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/studio-flat-london-road-sw17/3087791"
@@ -10979,7 +11569,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,227 / month (≈£935)"
+        "raw": "$1,214 / month (≈£935)"
       },
       "url": "https://www.alldaycity.com/l/ef3ca0e9d66c52c1/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-shannon-grove-sw9/3087809"
@@ -11000,7 +11590,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$6,062 / month (≈£4,620)"
+        "raw": "$5,998 / month (≈£4,620)"
       },
       "url": "https://www.alldaycity.com/l/ee6c1ba12a6ccebf/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1322281"
@@ -11021,7 +11611,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,593 / month (≈£3,500)"
+        "raw": "$4,544 / month (≈£3,500)"
       },
       "url": "https://www.alldaycity.com/l/ecd1903fa80a31d2/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1302496"
@@ -11042,7 +11632,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,231 / month (≈£1,700)"
+        "raw": "$2,207 / month (≈£1,700)"
       },
       "url": "https://www.alldaycity.com/l/e8934feb6bb1c525/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/1-bed-flat-caledonian-road-n7/3087774"
@@ -11063,7 +11653,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,930 / month (≈£2,995)"
+        "raw": "$3,888 / month (≈£2,995)"
       },
       "url": "https://www.alldaycity.com/l/e5986ebfdad90a0c/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/3-bed-flat-wembley-park-central-area-ha9/3087698"
@@ -11084,7 +11674,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,024 / month (≈£3,067)"
+        "raw": "$3,982 / month (≈£3,067)"
       },
       "url": "https://www.alldaycity.com/l/dc466c7eb09daf91/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1263036"
@@ -11105,7 +11695,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,745 / month (≈£1,330)"
+        "raw": "$1,727 / month (≈£1,330)"
       },
       "url": "https://www.alldaycity.com/l/dc3219ef73086f08/",
       "link": "https://www.spotahome.com/london/for-rent:studios/1317417"
@@ -11126,7 +11716,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,362 / month (≈£1,800)"
+        "raw": "$2,337 / month (≈£1,800)"
       },
       "url": "https://www.alldaycity.com/l/da7ad84f50a39b72/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-raymond-close-se26/3087728"
@@ -11147,7 +11737,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,658 / month (≈£2,788)"
+        "raw": "$3,619 / month (≈£2,788)"
       },
       "url": "https://www.alldaycity.com/l/d3f647fd93912080/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1301143"
@@ -11168,7 +11758,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$6,508 / month (≈£4,960)"
+        "raw": "$6,439 / month (≈£4,960)"
       },
       "url": "https://www.alldaycity.com/l/cd4f79c8b37f029c/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1305430"
@@ -11189,7 +11779,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$11,088 / month (≈£8,450)"
+        "raw": "$10,970 / month (≈£8,450)"
       },
       "url": "https://www.alldaycity.com/l/c839dcccaeae5c45/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-st-edmunds-terrace-nw8/3087714"
@@ -11210,7 +11800,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,362 / month (≈£1,800)"
+        "raw": "$2,337 / month (≈£1,800)"
       },
       "url": "https://www.alldaycity.com/l/c5b755b228912b50/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-broad-lane-n15/3087741"
@@ -11231,7 +11821,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$13,778 / month (≈£10,500)"
+        "raw": "$13,631 / month (≈£10,500)"
       },
       "url": "https://www.alldaycity.com/l/b9c75c7d4a37d5ca/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/928674"
@@ -11252,7 +11842,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,443 / month (≈£1,100)"
+        "raw": "$1,428 / month (≈£1,100)"
       },
       "url": "https://www.alldaycity.com/l/a7a41728dfb93e67/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/studio-flat-princes-square-w2/3087841"
@@ -11273,7 +11863,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$7,760 / month (≈£5,914)"
+        "raw": "$7,678 / month (≈£5,914)"
       },
       "url": "https://www.alldaycity.com/l/a632fa7ed4eb5418/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1322316"
@@ -11294,7 +11884,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,887 / month (≈£2,200)"
+        "raw": "$2,856 / month (≈£2,200)"
       },
       "url": "https://www.alldaycity.com/l/a37c99262d37e4c9/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-sienna-alto-se13/3087792"
@@ -11315,7 +11905,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,535 / month (≈£1,170)"
+        "raw": "$1,519 / month (≈£1,170)"
       },
       "url": "https://www.alldaycity.com/l/9ef8a67d3ea51274/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-flat-wayford-st-sw11/3087794"
@@ -11336,7 +11926,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,905 / month (≈£4,500)"
+        "raw": "$5,842 / month (≈£4,500)"
       },
       "url": "https://www.alldaycity.com/l/9adbe9271735a0fe/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1298990"
@@ -11357,7 +11947,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$6,561 / month (≈£5,000)"
+        "raw": "$6,491 / month (≈£5,000)"
       },
       "url": "https://www.alldaycity.com/l/93529d91a9151c28/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/3-bed-flat-queensway-w2/3087828"
@@ -11378,7 +11968,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,559 / month (≈£1,950)"
+        "raw": "$2,531 / month (≈£1,950)"
       },
       "url": "https://www.alldaycity.com/l/931e7ffd9be2b000/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/1-bed-flat-sinclair-road-w14/3087737"
@@ -11399,7 +11989,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,571 / month (≈£4,246)"
+        "raw": "$5,512 / month (≈£4,246)"
       },
       "url": "https://www.alldaycity.com/l/905cb9ce96e7916b/",
       "link": "https://www.spotahome.com/london/for-rent:studios/414609"
@@ -11420,7 +12010,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,741 / month (≈£4,375)"
+        "raw": "$5,680 / month (≈£4,375)"
       },
       "url": "https://www.alldaycity.com/l/8e96594be9353268/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-terraced-house-queensbridge-road-e8/3087846"
@@ -11441,7 +12031,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,887 / month (≈£2,200)"
+        "raw": "$2,856 / month (≈£2,200)"
       },
       "url": "https://www.alldaycity.com/l/8acc7377db96f538/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/1-bed-flat-essex-road-n1/3087813"
@@ -11462,7 +12052,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,018 / month (≈£2,300)"
+        "raw": "$2,986 / month (≈£2,300)"
       },
       "url": "https://www.alldaycity.com/l/870eaa026157e686/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/3-bed-terraced-house-mitcham-road-e6/3087699"
@@ -11483,7 +12073,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,706 / month (≈£1,300)"
+        "raw": "$1,688 / month (≈£1,300)"
       },
       "url": "https://www.alldaycity.com/l/8626cae4703699b3/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/studio-flat-cleveley-crescent-w5/3087858"
@@ -11504,7 +12094,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,123 / month (≈£3,142)"
+        "raw": "$4,079 / month (≈£3,142)"
       },
       "url": "https://www.alldaycity.com/l/855f09a05ed23375/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1322224"
@@ -11525,7 +12115,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,571 / month (≈£4,246)"
+        "raw": "$5,512 / month (≈£4,246)"
       },
       "url": "https://www.alldaycity.com/l/7cc0791ad1aea46b/",
       "link": "https://www.spotahome.com/london/for-rent:studios/414588"
@@ -11546,7 +12136,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,187 / month (≈£905)"
+        "raw": "$1,175 / month (≈£905)"
       },
       "url": "https://www.alldaycity.com/l/7c83ff78353bc395/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/1327360"
@@ -11567,7 +12157,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,155 / month (≈£880)"
+        "raw": "$1,142 / month (≈£880)"
       },
       "url": "https://www.alldaycity.com/l/729303bd2605d470/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-kennyland-court-nw4/3087746"
@@ -11588,7 +12178,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,199 / month (≈£3,200)"
+        "raw": "$4,154 / month (≈£3,200)"
       },
       "url": "https://www.alldaycity.com/l/6ca5090b39b3a0be/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-islington-n19/3087834"
@@ -11609,7 +12199,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$8,054 / month (≈£6,138)"
+        "raw": "$7,968 / month (≈£6,138)"
       },
       "url": "https://www.alldaycity.com/l/611702a8a50a18dd/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1322320"
@@ -11630,7 +12220,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,063 / month (≈£810)"
+        "raw": "$1,052 / month (≈£810)"
       },
       "url": "https://www.alldaycity.com/l/60589fe8a169295c/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/611609"
@@ -11651,7 +12241,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,801 / month (≈£3,659)"
+        "raw": "$4,750 / month (≈£3,659)"
       },
       "url": "https://www.alldaycity.com/l/603b974f5c992d5a/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1322393"
@@ -11672,7 +12262,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,117 / month (≈£3,900)"
+        "raw": "$5,063 / month (≈£3,900)"
       },
       "url": "https://www.alldaycity.com/l/602873e4e5b6ac68/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/4-bed-flat-old-kent-road-se1/3087805"
@@ -11693,7 +12283,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,264 / month (≈£3,250)"
+        "raw": "$4,219 / month (≈£3,250)"
       },
       "url": "https://www.alldaycity.com/l/5ead35bac16126f3/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-fountain-court-se1/3087739"
@@ -11714,7 +12304,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$919 / month (≈£700)"
+        "raw": "$909 / month (≈£700)"
       },
       "url": "https://www.alldaycity.com/l/57fed3c8d00e7c6d/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-lyttelton-road-n2/3087748"
@@ -11735,7 +12325,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,247 / month (≈£950)"
+        "raw": "$1,233 / month (≈£950)"
       },
       "url": "https://www.alldaycity.com/l/561b9164cc6501ac/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-flat-clive-house-sw8/3087730"
@@ -11756,7 +12346,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,181 / month (≈£900)"
+        "raw": "$1,168 / month (≈£900)"
       },
       "url": "https://www.alldaycity.com/l/5545b04a077b74e9/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-flat-thomas-baines-road-sw11/3087747"
@@ -11777,7 +12367,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$4,593 / month (≈£3,500)"
+        "raw": "$4,544 / month (≈£3,500)"
       },
       "url": "https://www.alldaycity.com/l/54be7e67aa6dfc19/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1743369"
@@ -11798,7 +12388,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,202 / month (≈£2,440)"
+        "raw": "$3,168 / month (≈£2,440)"
       },
       "url": "https://www.alldaycity.com/l/53f7ef2b30818538/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1303285"
@@ -11819,7 +12409,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,952 / month (≈£2,250)"
+        "raw": "$2,921 / month (≈£2,250)"
       },
       "url": "https://www.alldaycity.com/l/5345c9236090327c/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/1-bed-flat-balham-high-road-sw17/3087761"
@@ -11840,7 +12430,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,115 / month (≈£850)"
+        "raw": "$1,103 / month (≈£850)"
       },
       "url": "https://www.alldaycity.com/l/50769b1155f27e8d/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-flat-lockwood-house-se11/3087778"
@@ -11861,7 +12451,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,050 / month (≈£800)"
+        "raw": "$1,039 / month (≈£800)"
       },
       "url": "https://www.alldaycity.com/l/4c3584c02c08e90f/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-flat-cullum-welch-court-n1/3087709"
@@ -11882,7 +12472,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,102 / month (≈£840)"
+        "raw": "$1,090 / month (≈£840)"
       },
       "url": "https://www.alldaycity.com/l/4c31645419961ff8/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-flat-bunning-way-n7/3087815"
@@ -11903,7 +12493,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$6,208 / month (≈£4,731)"
+        "raw": "$6,142 / month (≈£4,731)"
       },
       "url": "https://www.alldaycity.com/l/48bf8cecf28589d7/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1322310"
@@ -11924,7 +12514,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,493 / month (≈£1,900)"
+        "raw": "$2,467 / month (≈£1,900)"
       },
       "url": "https://www.alldaycity.com/l/47a7bb298a4a3602/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/1-bed-flat-isle-of-dogs-e14/3087816"
@@ -11945,7 +12535,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$984 / month (≈£750)"
+        "raw": "$974 / month (≈£750)"
       },
       "url": "https://www.alldaycity.com/l/43f46299bd1aa3e0/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/613030"
@@ -11966,7 +12556,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,577 / month (≈£4,250)"
+        "raw": "$5,517 / month (≈£4,250)"
       },
       "url": "https://www.alldaycity.com/l/42fffd301d749a8a/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1322306"
@@ -11987,7 +12577,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,247 / month (≈£950)"
+        "raw": "$1,233 / month (≈£950)"
       },
       "url": "https://www.alldaycity.com/l/41cf57bdfbc52d48/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/room-in-a-shared-house-brent-park-road-nw4/3087838"
@@ -12008,7 +12598,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,756 / month (≈£2,100)"
+        "raw": "$2,726 / month (≈£2,100)"
       },
       "url": "https://www.alldaycity.com/l/37e6bbe6e6b9ee51/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-caxton-road-n22/3087719"
@@ -12029,7 +12619,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,231 / month (≈£1,700)"
+        "raw": "$2,207 / month (≈£1,700)"
       },
       "url": "https://www.alldaycity.com/l/37406e4b29c81cdc/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-anerley-road-se20/3087865"
@@ -12050,7 +12640,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,050 / month (≈£800)"
+        "raw": "$1,039 / month (≈£800)"
       },
       "url": "https://www.alldaycity.com/l/373630096ff973b3/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/1298031"
@@ -12071,7 +12661,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,804 / month (≈£2,899)"
+        "raw": "$3,763 / month (≈£2,899)"
       },
       "url": "https://www.alldaycity.com/l/2df5d9b989af4659/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/3-bed-flat-tanner-point-e13/3087797"
@@ -12092,7 +12682,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$6,548 / month (≈£4,990)"
+        "raw": "$6,478 / month (≈£4,990)"
       },
       "url": "https://www.alldaycity.com/l/2c05d7ddcb030ca4/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1322314"
@@ -12113,7 +12703,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$3,084 / month (≈£2,350)"
+        "raw": "$3,051 / month (≈£2,350)"
       },
       "url": "https://www.alldaycity.com/l/2bda34309a6d8b0b/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/1-bed-flat-lowfield-road-nw6/3087811"
@@ -12134,7 +12724,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,801 / month (≈£2,135)"
+        "raw": "$2,772 / month (≈£2,135)"
       },
       "url": "https://www.alldaycity.com/l/288ea7ae11bd534f/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1287872"
@@ -12155,7 +12745,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,756 / month (≈£2,100)"
+        "raw": "$2,726 / month (≈£2,100)"
       },
       "url": "https://www.alldaycity.com/l/2876584628348f10/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-gipsy-road-se27/3087836"
@@ -12176,7 +12766,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$7,873 / month (≈£6,000)"
+        "raw": "$7,789 / month (≈£6,000)"
       },
       "url": "https://www.alldaycity.com/l/26f94a2c1a4746ec/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/614041"
@@ -12197,7 +12787,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$5,157 / month (≈£3,930)"
+        "raw": "$5,102 / month (≈£3,930)"
       },
       "url": "https://www.alldaycity.com/l/21dcc82fc972cbc7/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1322301"
@@ -12218,7 +12808,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$2,611 / month (≈£1,990)"
+        "raw": "$2,583 / month (≈£1,990)"
       },
       "url": "https://www.alldaycity.com/l/1d2d3f3eca5b064c/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/1303279"
@@ -12239,7 +12829,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$1,325 / month (≈£1,010)"
+        "raw": "$1,311 / month (≈£1,010)"
       },
       "url": "https://www.alldaycity.com/l/1afc200cb2844da8/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/1327361"
@@ -12260,7 +12850,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$11,612 / month (≈£8,850)"
+        "raw": "$11,489 / month (≈£8,850)"
       },
       "url": "https://www.alldaycity.com/l/19db4b0c6f8a753b/",
       "link": "https://www.spotahome.com/london/for-rent:apartments/363445"
@@ -12281,7 +12871,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$919 / month (≈£700)"
+        "raw": "$909 / month (≈£700)"
       },
       "url": "https://www.alldaycity.com/l/1710dd9c15af9bad/",
       "link": "https://www.spotahome.com/london/for-rent:rooms/613031"
@@ -12302,7 +12892,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$6,561 / month (≈£5,000)"
+        "raw": "$6,491 / month (≈£5,000)"
       },
       "url": "https://www.alldaycity.com/l/0ed2761a661ab2c7/",
       "link": "https://www.openrent.co.uk/property-to-rent/london/2-bed-flat-alberta-court-north-e14/3087874"

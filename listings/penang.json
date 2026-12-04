@@ -1,7 +1,7 @@
 {
   "name": "alldaycity",
   "place": "penang",
-  "count": 116,
+  "count": 129,
   "listings": [
     {
       "uid": "0000003",
@@ -32,6 +32,87 @@
       ],
       "url": "https://www.alldaycity.com/l/0000006/",
       "link": "https://theforestorigin.com"
+    },
+    {
+      "uid": "b8512bbfb43e245c",
+      "title": "sales representative",
+      "company": "veta virtual",
+      "description": "You will contact potential clients via phone, email, or online messages to learn their needs, explain products clearly, and handle objections while building relationships that lead to sales.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-12-02",
+      "salary": {
+        "min": 5208,
+        "max": 14250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/b8512bbfb43e245c/",
+      "link": "https://www.piperpiperpiper.com/jobs/b8512bbfb43e245c/"
+    },
+    {
+      "uid": "4fc3176f54458c8c",
+      "title": "paid media strategist: google & li",
+      "company": "properexpression",
+      "description": "You will own paid media strategy and execution for large client accounts, including launching, testing, tuning, and scaling campaigns on Google Ads, LinkedIn Ads, Meta Ads, and Bing Ads while writing SEC-regulated ad copy.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-12-02",
+      "salary": {
+        "min": 5242,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/4fc3176f54458c8c/",
+      "link": "https://www.piperpiperpiper.com/jobs/4fc3176f54458c8c/"
+    },
+    {
+      "uid": "cbcc067a0d51187f",
+      "title": "account executive",
+      "company": "euler",
+      "description": "You will act as a self-motivated Account Executive responsible for identifying high-value prospects, conducting cold outreach, and closing deals through outbound sales tactics.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-12-02",
+      "salary": {
+        "min": 5208,
+        "max": 14250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/cbcc067a0d51187f/",
+      "link": "https://www.piperpiperpiper.com/jobs/cbcc067a0d51187f/"
     },
     {
       "uid": "96e912050d266659",
@@ -163,7 +244,7 @@
       ],
       "posted": "2026-11-30",
       "salary": {
-        "min": 3776,
+        "min": 3750,
         "max": 6458,
         "currency": "USD",
         "period": "month",
@@ -171,6 +252,138 @@
       },
       "url": "https://www.alldaycity.com/l/93b7130af3348ed0/",
       "link": "https://www.piperpiperpiper.com/jobs/93b7130af3348ed0/"
+    },
+    {
+      "uid": "66aa6876474aef21",
+      "title": "engineering productivity engineer",
+      "company": "supabase",
+      "description": "You will own the engineering operations experience from local setup to production deployment by building developer-centric tools such as IDEs, code search, testing, CI/CD, and AI-assisted workflows while optimizing team productivity metrics.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-25",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/66aa6876474aef21/",
+      "link": "https://www.piperpiperpiper.com/jobs/66aa6876474aef21/"
+    },
+    {
+      "uid": "fff21a49258640d6",
+      "title": "senior react full-stack developer",
+      "company": "lemon.io",
+      "description": "You will work as a Senior Node & React developer to build software solutions that improve business processes, manage client relationships, and deliver technical results independently.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "dynamitejobs",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "ARG",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BIH",
+        "BOL",
+        "BRA",
+        "CAN",
+        "CHE",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GTM",
+        "HKG",
+        "HND",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KOR",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDA",
+        "MEX",
+        "MKD",
+        "MLT",
+        "MNE",
+        "MYS",
+        "NIC",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "POL",
+        "PRT",
+        "PRY",
+        "ROU",
+        "SGP",
+        "SLV",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TUR",
+        "TWN",
+        "UKR",
+        "URY",
+        "USA",
+        "VEN",
+        "VNM",
+        "ZAF"
+      ],
+      "posted": "2026-11-24",
+      "salary": {
+        "min": 6250,
+        "max": 14938,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/fff21a49258640d6/",
+      "link": "https://www.piperpiperpiper.com/jobs/fff21a49258640d6/"
     },
     {
       "uid": "9a85835f4782e712",
@@ -207,8 +420,8 @@
       ],
       "posted": "2026-11-23",
       "salary": {
-        "min": 5214,
-        "max": 14190,
+        "min": 5208,
+        "max": 14250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -260,8 +473,8 @@
       ],
       "posted": "2026-11-21",
       "salary": {
-        "min": 7160,
-        "max": 16728,
+        "min": 7413,
+        "max": 16874,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -372,8 +585,8 @@
       ],
       "posted": "2026-11-21",
       "salary": {
-        "min": 6466,
-        "max": 15600,
+        "min": 5835,
+        "max": 15502,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -582,8 +795,8 @@
       ],
       "posted": "2026-11-11",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -713,13 +926,57 @@
       "posted": "2026-11-10",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
       },
       "url": "https://www.alldaycity.com/l/f7fd357469a41b67/",
       "link": "https://www.piperpiperpiper.com/jobs/f7fd357469a41b67/"
+    },
+    {
+      "uid": "70c95be71a7cedd6",
+      "title": "account executive (au, nz)",
+      "company": "supabase",
+      "description": "You will act as an Account Executive responsible for selling Supabase's commercial and enterprise solutions to founders and technical buyers in Australia and New Zealand, managing the full sales cycle from initial contact to deal closure while collaborating with engineering leaders.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "AUS",
+        "BGD",
+        "CHN",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KOR",
+        "LKA",
+        "MYS",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TWN",
+        "VNM"
+      ],
+      "posted": "2026-11-10",
+      "salary": {
+        "min": 5208,
+        "max": 14250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/70c95be71a7cedd6/",
+      "link": "https://www.piperpiperpiper.com/jobs/70c95be71a7cedd6/"
     },
     {
       "uid": "f200a35abe99dba6",
@@ -825,7 +1082,7 @@
       "posted": "2026-11-07",
       "salary": {
         "min": 4167,
-        "max": 10416,
+        "max": 11250,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -852,7 +1109,7 @@
       "posted": "2026-11-05",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -878,8 +1135,8 @@
       ],
       "posted": "2026-11-05",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -906,7 +1163,7 @@
       "posted": "2026-11-05",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -940,6 +1197,33 @@
       },
       "url": "https://www.alldaycity.com/l/ce27c92b08f1f053/",
       "link": "https://www.piperpiperpiper.com/jobs/ce27c92b08f1f053/"
+    },
+    {
+      "uid": "f1dce596a2270e38",
+      "title": "billing support specialist",
+      "company": "supabase",
+      "description": "You will handle billing inquiries across EMEA, resolve technical payment issues, triage cases, and collaborate with engineering teams to improve support workflows.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-02",
+      "salary": {
+        "min": 5000,
+        "max": 8334,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/f1dce596a2270e38/",
+      "link": "https://www.piperpiperpiper.com/jobs/f1dce596a2270e38/"
     },
     {
       "uid": "aae8916dd1c8ddf7",
@@ -987,7 +1271,7 @@
       "posted": "2026-10-31",
       "salary": {
         "min": 7188,
-        "max": 18728,
+        "max": 18792,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1014,7 +1298,7 @@
       "posted": "2026-10-31",
       "salary": {
         "min": 7188,
-        "max": 18728,
+        "max": 18792,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1047,8 +1331,8 @@
       ],
       "posted": "2026-10-31",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1306,8 +1590,8 @@
       ],
       "posted": "2026-10-22",
       "salary": {
-        "min": 6224,
-        "max": 8005,
+        "min": 6250,
+        "max": 7916,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1438,7 +1722,7 @@
       "posted": "2026-10-22",
       "salary": {
         "min": 6250,
-        "max": 14584,
+        "max": 14938,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1656,8 +1940,8 @@
       ],
       "posted": "2026-10-20",
       "salary": {
-        "min": 7160,
-        "max": 16728,
+        "min": 7413,
+        "max": 16874,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1683,7 +1967,7 @@
       ],
       "posted": "2026-10-20",
       "salary": {
-        "min": 3776,
+        "min": 3750,
         "max": 6458,
         "currency": "USD",
         "period": "month",
@@ -1710,7 +1994,7 @@
       ],
       "posted": "2026-10-19",
       "salary": {
-        "min": 3776,
+        "min": 3750,
         "max": 6458,
         "currency": "USD",
         "period": "month",
@@ -1737,8 +2021,8 @@
       ],
       "posted": "2026-10-19",
       "salary": {
-        "min": 4938,
-        "max": 11562,
+        "min": 5000,
+        "max": 12500,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1764,8 +2048,8 @@
       ],
       "posted": "2026-10-18",
       "salary": {
-        "min": 4938,
-        "max": 11562,
+        "min": 5000,
+        "max": 12500,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1791,8 +2075,8 @@
       ],
       "posted": "2026-10-18",
       "salary": {
-        "min": 4938,
-        "max": 11562,
+        "min": 5000,
+        "max": 12500,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1925,8 +2209,8 @@
       ],
       "posted": "2026-10-14",
       "salary": {
-        "min": 5834,
-        "max": 17974,
+        "min": 6042,
+        "max": 17551,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -1980,7 +2264,7 @@
       "posted": "2026-10-11",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2114,7 +2398,7 @@
       "posted": "2026-10-07",
       "salary": {
         "min": 7188,
-        "max": 18728,
+        "max": 18792,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2141,7 +2425,7 @@
       "posted": "2026-10-07",
       "salary": {
         "min": 7188,
-        "max": 18728,
+        "max": 18792,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2168,7 +2452,7 @@
       "posted": "2026-10-06",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2212,7 +2496,7 @@
       "posted": "2026-10-06",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2266,7 +2550,7 @@
       "posted": "2026-10-05",
       "salary": {
         "min": 4584,
-        "max": 12084,
+        "max": 12170,
         "currency": "USD",
         "period": "month",
         "estimated": true
@@ -2275,141 +2559,193 @@
       "link": "https://www.piperpiperpiper.com/jobs/51c6cddc9f74b6d7/"
     },
     {
-      "uid": "8651b9da54eed2b1",
-      "title": "freelance writer",
-      "company": "iapwe",
-      "description": "You will draft content for various topics while collaborating with an editorial team, ensuring timely responses to requests and maintaining deadlines using Microsoft Word.",
-      "type": "job",
-      "hub": "global",
+      "uid": "d81f693c608f3a4e",
+      "title": "room, bayan lepas",
+      "description": "middle room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
       "tier": "discovered",
       "verified": false,
-      "source": "remotive",
+      "source": "ibilik",
       "reach": [
-        "worldwide"
+        "penang"
       ],
-      "open": [
-        "worldwide"
-      ],
-      "posted": "2026-10-04",
+      "posted": "2026-12-03",
       "salary": {
-        "min": 8667,
-        "max": 13000,
-        "currency": "USD",
-        "period": "month"
+        "min": null,
+        "max": null,
+        "raw": "$180 / month (≈RM750)"
       },
-      "url": "https://www.alldaycity.com/l/8651b9da54eed2b1/",
-      "link": "https://www.piperpiperpiper.com/jobs/8651b9da54eed2b1/"
+      "url": "https://www.alldaycity.com/l/d81f693c608f3a4e/",
+      "link": "https://www.ibilik.com/room-rentals/019aeae2-b860-7a00-87c3-44934275cf94/middle-room-at-bayan-lepas-penang-8148537"
     },
     {
-      "uid": "35c21f46dedc74ed",
-      "title": "freelance copywriter",
-      "company": "coalition technologies",
-      "description": "You will create SEO-driven content such as category pages, product descriptions, blog posts, and landing pages while researching client-specific guidelines and adapting to different brand voices.",
-      "type": "job",
-      "hub": "global",
+      "uid": "cff14364e7cf5d0f",
+      "title": "room, bayan lepas",
+      "description": "master room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
       "tier": "discovered",
       "verified": false,
-      "source": "remotive",
+      "source": "ibilik",
       "reach": [
-        "worldwide"
+        "penang"
       ],
-      "open": [
-        "worldwide"
-      ],
-      "posted": "2026-10-02",
+      "posted": "2026-12-03",
       "salary": {
-        "min": 1667,
-        "max": 2917,
-        "currency": "USD",
-        "period": "month"
+        "min": null,
+        "max": null,
+        "raw": "$204 / month (≈RM850)"
       },
-      "url": "https://www.alldaycity.com/l/35c21f46dedc74ed/",
-      "link": "https://www.piperpiperpiper.com/jobs/35c21f46dedc74ed/"
+      "url": "https://www.alldaycity.com/l/cff14364e7cf5d0f/",
+      "link": "https://www.ibilik.com/room-rentals/019aeae2-aeec-7e00-a420-b5dab45d9947/extra-large-double-bedroom-at-bayan-lepas-penang-8145169"
     },
     {
-      "uid": "0b9f35dc334cb9ec",
-      "title": "senior react full-stack developer",
-      "company": "lemon.io",
-      "description": "You will act as a Senior Developer handling commercial projects for clients who have technical backgrounds, focusing on React.js, Python, or other specified technologies.",
-      "type": "job",
-      "hub": "global",
+      "uid": "cd36f054da41d633",
+      "title": "room, seberang perai",
+      "description": "middle room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
       "tier": "discovered",
       "verified": false,
-      "source": "remotive",
+      "source": "ibilik",
       "reach": [
-        "worldwide"
+        "penang"
       ],
-      "open": [
-        "ALB",
-        "AUS",
-        "AUT",
-        "BEL",
-        "BGD",
-        "BGR",
-        "BIH",
-        "CAN",
-        "CHE",
-        "CHN",
-        "CYP",
-        "CZE",
-        "DEU",
-        "DNK",
-        "ESP",
-        "EST",
-        "FIN",
-        "FRA",
-        "GBR",
-        "GRC",
-        "HKG",
-        "HRV",
-        "HUN",
-        "IDN",
-        "IND",
-        "IRL",
-        "ISL",
-        "ITA",
-        "JPN",
-        "KOR",
-        "LKA",
-        "LTU",
-        "LUX",
-        "LVA",
-        "MDA",
-        "MKD",
-        "MLT",
-        "MNE",
-        "MYS",
-        "NLD",
-        "NOR",
-        "NPL",
-        "NZL",
-        "PAK",
-        "PHL",
-        "POL",
-        "PRT",
-        "ROU",
-        "SGP",
-        "SRB",
-        "SVK",
-        "SVN",
-        "SWE",
-        "THA",
-        "TUR",
-        "TWN",
-        "UKR",
-        "USA",
-        "VNM"
-      ],
-      "posted": "2026-10-02",
+      "posted": "2026-12-03",
       "salary": {
-        "min": 6250,
-        "max": 14584,
-        "currency": "USD",
-        "period": "month",
-        "estimated": true
+        "min": null,
+        "max": null,
+        "raw": "$132 / month (≈RM550)"
       },
-      "url": "https://www.alldaycity.com/l/0b9f35dc334cb9ec/",
-      "link": "https://www.piperpiperpiper.com/jobs/0b9f35dc334cb9ec/"
+      "url": "https://www.alldaycity.com/l/cd36f054da41d633/",
+      "link": "https://www.ibilik.com/room-rentals/019ee54e-1dec-7873-ae9c-94ce7d74c3ec/fully-furnished-single-room-for-rent-raja-uda-butterworth-penang"
+    },
+    {
+      "uid": "c4aeb2eac03ec44f",
+      "title": "room, seberang perai",
+      "description": "single room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$132 / month (≈RM550)"
+      },
+      "url": "https://www.alldaycity.com/l/c4aeb2eac03ec44f/",
+      "link": "https://www.ibilik.com/room-rentals/01a0f0eb-fa19-7892-8c01-36a8586606ae/single-room-at-perai-near-bm-butterworth"
+    },
+    {
+      "uid": "6f5efecfd619859b",
+      "title": "room, seberang perai",
+      "description": "single room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$108 / month (≈RM450)"
+      },
+      "url": "https://www.alldaycity.com/l/6f5efecfd619859b/",
+      "link": "https://www.ibilik.com/room-rentals/019aeae1-552f-7300-a827-2d177b3440a8/palma-rm-450-female-aircond-single-perai-jalan-baru"
+    },
+    {
+      "uid": "1c2f8318e4c67610",
+      "title": "room, seberang perai",
+      "description": "single room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$108 / month (≈RM450)"
+      },
+      "url": "https://www.alldaycity.com/l/1c2f8318e4c67610/",
+      "link": "https://www.ibilik.com/room-rentals/019aeae2-2cca-74b1-beca-6ac0d703d90b/palma-rm-450-mixed-gender-aircond-single-perai-jalan-baru"
+    },
+    {
+      "uid": "153ecda688fb1ee9",
+      "title": "room, bayan lepas",
+      "description": "middle room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$180 / month (≈RM750)"
+      },
+      "url": "https://www.alldaycity.com/l/153ecda688fb1ee9/",
+      "link": "https://www.ibilik.com/room-rentals/019aeae2-b861-7193-917b-d0720193367b/middle-room-at-bayan-lepas-penang-8148542"
+    },
+    {
+      "uid": "0a10673cec445836",
+      "title": "room, bayan lepas",
+      "description": "single room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$156 / month (≈RM650)"
+      },
+      "url": "https://www.alldaycity.com/l/0a10673cec445836/",
+      "link": "https://www.ibilik.com/room-rentals/019aeae2-aee8-7942-b6a9-ebc828d6af35/single-room-at-bayan-lepas-penang-8145166"
+    },
+    {
+      "uid": "003bbcf99fccdcbf",
+      "title": "room, sungai ara",
+      "description": "middle room, shared bathroom",
+      "type": "property",
+      "hub": "george-town",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ibilik",
+      "reach": [
+        "penang"
+      ],
+      "posted": "2026-12-03",
+      "salary": {
+        "min": null,
+        "max": null,
+        "raw": "$216 / month (≈RM900)"
+      },
+      "url": "https://www.alldaycity.com/l/003bbcf99fccdcbf/",
+      "link": "https://www.ibilik.com/room-rentals/019f9e18-152a-7ac2-b7a7-aa8267a89947/spacious-middle-room-with-balcony-at-the-clovers-bayan-lepas"
     },
     {
       "uid": "dec82759a8377aed",
@@ -2427,7 +2763,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$133 / month (≈RM550)"
+        "raw": "$132 / month (≈RM550)"
       },
       "url": "https://www.alldaycity.com/l/dec82759a8377aed/",
       "link": "https://www.ibilik.com/room-rentals/019fe472-0d63-7861-88f3-794737e77276/air-cond-room-at-island-glades-for-rent-aewo"
@@ -2448,7 +2784,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$121 / month (≈RM500)"
+        "raw": "$120 / month (≈RM500)"
       },
       "url": "https://www.alldaycity.com/l/dd783be3d699f0a1/",
       "link": "https://www.ibilik.com/room-rentals/019fdf95-bd70-7c80-af25-bd9fbaf6d59e/one-imperial-bayan-lepas"
@@ -2469,7 +2805,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$87 / month (≈RM360)"
+        "raw": "$86 / month (≈RM360)"
       },
       "url": "https://www.alldaycity.com/l/d7e40fef468048b3/",
       "link": "https://www.ibilik.com/room-rentals/019fe064-d6ef-7461-be50-c429f1cdb306/aircond-room-at-taman-inderawasih-perai-4g3d"
@@ -2490,7 +2826,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$133 / month (≈RM550)"
+        "raw": "$132 / month (≈RM550)"
       },
       "url": "https://www.alldaycity.com/l/8742a9990ac0cf0c/",
       "link": "https://www.ibilik.com/room-rentals/019b4f66-a119-7332-b2af-6deb3e0ed767/single-room-at-gurney-area"
@@ -2511,7 +2847,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$194 / month (≈RM800)"
+        "raw": "$192 / month (≈RM800)"
       },
       "url": "https://www.alldaycity.com/l/37b055db223f7ce5/",
       "link": "https://www.ibilik.com/room-rentals/019d5954-14a2-7db0-9f8a-8cd21e84b8fd/middle-room-6a0w"
@@ -2532,7 +2868,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$146 / month (≈RM600)"
+        "raw": "$144 / month (≈RM600)"
       },
       "url": "https://www.alldaycity.com/l/36bd21882097672b/",
       "link": "https://www.ibilik.com/room-rentals/019aeae2-01fc-7580-acc3-dafc58a17cfb/master-room-at-k-residence-seberang-jaya-seberang-perai"
@@ -2553,7 +2889,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$109 / month (≈RM450)"
+        "raw": "$108 / month (≈RM450)"
       },
       "url": "https://www.alldaycity.com/l/34b7efc595feb30f/",
       "link": "https://www.ibilik.com/room-rentals/019fe484-8ef4-7aa0-889a-f7d79d7c0ae3/single-room-perwi-butterworth"
@@ -2574,7 +2910,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$97 / month (≈RM400)"
+        "raw": "$96 / month (≈RM400)"
       },
       "url": "https://www.alldaycity.com/l/14a41c2f660f0567/",
       "link": "https://www.ibilik.com/room-rentals/019aeae3-397b-7c02-9bed-80ea585c9190/k-residence-small-room-seberang-jaya-8248440"
@@ -2595,7 +2931,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$143 / month (≈RM590)"
+        "raw": "$142 / month (≈RM590)"
       },
       "url": "https://www.alldaycity.com/l/084753841b9f1b14/",
       "link": "https://www.ibilik.com/room-rentals/019aeae5-3b63-7281-8b89-7a097ef090b8/platinum-3-furnished-aircond-middle-room-include-utilities-share-bathroom-mix-gender"
@@ -2616,7 +2952,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$315 / month (≈RM1,300)"
+        "raw": "$312 / month (≈RM1,300)"
       },
       "url": "https://www.alldaycity.com/l/cc2f44bcd3ac8225/",
       "link": "https://www.ibilik.com/room-rentals/019cc28a-5304-7023-8352-182e89bf90d6/studio-14k8"
@@ -2637,7 +2973,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$121 / month (≈RM500)"
+        "raw": "$120 / month (≈RM500)"
       },
       "url": "https://www.alldaycity.com/l/cb02cee5999a511a/",
       "link": "https://www.ibilik.com/room-rentals/01a07f45-ca32-7e82-af7e-21802cf81edf/room-for-rent-the-stone-paya-terubong-free-internet-utility-bill-fully-furnished"
@@ -2658,7 +2994,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$104 / month (≈RM430)"
+        "raw": "$103 / month (≈RM430)"
       },
       "url": "https://www.alldaycity.com/l/8646bd6da7b328a8/",
       "link": "https://www.ibilik.com/room-rentals/019aeae4-4f9a-7800-81df-add99c9427e2/bm-fully-furnished-including-utilities-8377897"
@@ -2679,7 +3015,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$141 / month (≈RM580)"
+        "raw": "$139 / month (≈RM580)"
       },
       "url": "https://www.alldaycity.com/l/7a14f8366fdaafce/",
       "link": "https://www.ibilik.com/room-rentals/019aeae3-a4bf-7c21-902a-b43b2e83e976/middle-room-at-taman-industri-impian-bukit-mertajam-8329018"
@@ -2700,7 +3036,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$146 / month (≈RM600)"
+        "raw": "$144 / month (≈RM600)"
       },
       "url": "https://www.alldaycity.com/l/4e36a16a5a59b7ff/",
       "link": "https://www.ibilik.com/room-rentals/01a08078-405e-7a00-a43d-d03fe63e5cd6/middle-room-00fw"
@@ -2721,7 +3057,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$129 / month (≈RM530)"
+        "raw": "$127 / month (≈RM530)"
       },
       "url": "https://www.alldaycity.com/l/4c4503a25307829e/",
       "link": "https://www.ibilik.com/room-rentals/01a083ff-33ae-7762-8db3-92b6c25c32ae/male-single-room-on-the-clovers-bayan-lepas-near-airport"
@@ -2742,7 +3078,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$104 / month (≈RM430)"
+        "raw": "$103 / month (≈RM430)"
       },
       "url": "https://www.alldaycity.com/l/2abdd8e58bc68e52/",
       "link": "https://www.ibilik.com/room-rentals/019aeae5-6f17-7fd2-8cc6-0cb22cd8f2d4/bm-fully-furnished-including-utilities-room-for-rent-8418082"
@@ -2763,7 +3099,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$146 / month (≈RM600)"
+        "raw": "$144 / month (≈RM600)"
       },
       "url": "https://www.alldaycity.com/l/22b316f1364767f8/",
       "link": "https://www.ibilik.com/room-rentals/01a06246-f5cc-7281-8d1e-820849152972/single-room-8sqj"
@@ -2784,7 +3120,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$194 / month (≈RM800)"
+        "raw": "$192 / month (≈RM800)"
       },
       "url": "https://www.alldaycity.com/l/134b1c123510330b/",
       "link": "https://www.ibilik.com/room-rentals/019aeae5-7b78-7b22-a9cf-91e7e103851a/cozy-middle-room-with-private-balcony-at-arena-residence-bayan-baru"
@@ -2805,7 +3141,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$170 / month (≈RM700)"
+        "raw": "$168 / month (≈RM700)"
       },
       "url": "https://www.alldaycity.com/l/ef54258522d847d1/",
       "link": "https://www.ibilik.com/room-rentals/019c2d0e-f67d-73e2-92c8-fbfa93e77ee8/beautiful-female-room-bayan-baru-near-blepas-fiz-spice-sunshine-square"
@@ -2826,7 +3162,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$109 / month (≈RM450)"
+        "raw": "$108 / month (≈RM450)"
       },
       "url": "https://www.alldaycity.com/l/e6d29fd22eb88167/",
       "link": "https://www.ibilik.com/room-rentals/01a0c2d3-99aa-78c0-a071-871e610af4f6/middle-bedroom-with-queen-bed"
@@ -2847,7 +3183,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$146 / month (≈RM600)"
+        "raw": "$144 / month (≈RM600)"
       },
       "url": "https://www.alldaycity.com/l/acff49d97f5579a0/",
       "link": "https://www.ibilik.com/room-rentals/01a03bee-0f66-7cf2-88e8-4bb7b5e59359/room-for-rent-setia-sky-vista-relau-sg-ara"
@@ -2868,7 +3204,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$136 / month (≈RM560)"
+        "raw": "$134 / month (≈RM560)"
       },
       "url": "https://www.alldaycity.com/l/7b9c2d713c2ad08a/",
       "link": "https://www.ibilik.com/room-rentals/019aeae4-de98-7980-a784-87602976cdc9/cozy-private-room-at-the-golden-triangle-relau"
@@ -2889,7 +3225,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$243 / month (≈RM1,000)"
+        "raw": "$240 / month (≈RM1,000)"
       },
       "url": "https://www.alldaycity.com/l/7b383dae875db777/",
       "link": "https://www.ibilik.com/room-rentals/019c2cf2-6d6e-79e0-8eb7-8c3c137f39f4/master-room-arena-residence-near-blepas-fiz-spice-sunshine-square-limited-offer"
@@ -2910,7 +3246,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$109 / month (≈RM450)"
+        "raw": "$108 / month (≈RM450)"
       },
       "url": "https://www.alldaycity.com/l/793fe88412ba48d5/",
       "link": "https://www.ibilik.com/room-rentals/019c0779-fbed-7601-9f21-5a3a9ac24b87/middle-room-iw7p"
@@ -2931,7 +3267,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$133 / month (≈RM550)"
+        "raw": "$132 / month (≈RM550)"
       },
       "url": "https://www.alldaycity.com/l/70032eb621675234/",
       "link": "https://my.roomz.asia/rent/room/fglhhr/simpang-ampat-new-renovation-single-room-%EF%B8%8F-grab-it-fast-last-one-bukit-mertajam"
@@ -2952,7 +3288,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$165 / month (≈RM680)"
+        "raw": "$163 / month (≈RM680)"
       },
       "url": "https://www.alldaycity.com/l/40ee3310c93c201e/",
       "link": "https://www.ibilik.com/room-rentals/019aeae3-4785-7ee0-9056-2bc128fc7254/cozy-middle-room-with-private-balcony-at-arena-residence-bayan-baru-xbnn"
@@ -2973,7 +3309,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$170 / month (≈RM700)"
+        "raw": "$168 / month (≈RM700)"
       },
       "url": "https://www.alldaycity.com/l/3693dc7cf8414a76/",
       "link": "https://www.ibilik.com/room-rentals/019bdafe-7457-76f0-9095-3fb0d4b28904/spacious-middle-room-at-jelutong-penang-near-blepas-fiz-egate"
@@ -2994,7 +3330,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$133 / month (≈RM550)"
+        "raw": "$132 / month (≈RM550)"
       },
       "url": "https://www.alldaycity.com/l/155738c9a24bb64e/",
       "link": "https://www.ibilik.com/room-rentals/01a0c2ae-7604-7420-8afb-e1e60c168f14/delux-middle-room-with-seaview-near-gurney-lotus-include-wifi-ac"
@@ -3015,7 +3351,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$182 / month (≈RM750)"
+        "raw": "$180 / month (≈RM750)"
       },
       "url": "https://www.alldaycity.com/l/fd57ed0f5e23daf2/",
       "link": "https://www.ibilik.com/room-rentals/019aeae4-185f-7db1-b5d8-dcb1f9453168/female-only-unit-room-with-spacious-balcony"
@@ -3036,7 +3372,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$141 / month (≈RM580)"
+        "raw": "$139 / month (≈RM580)"
       },
       "url": "https://www.alldaycity.com/l/f6f942ea5b01099f/",
       "link": "https://www.ibilik.com/room-rentals/01a07aec-1133-7422-91b0-a235c4ba44e1/private-bedroom-in-the-spring-condo-penang"
@@ -3057,7 +3393,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$267 / month (≈RM1,100)"
+        "raw": "$264 / month (≈RM1,100)"
       },
       "url": "https://www.alldaycity.com/l/d50bf6b3a480a132/",
       "link": "https://www.ibilik.com/room-rentals/01a0d1e9-fefb-73e2-824a-52afdeb937e8/master-room-for-rent-at-jelutong-penang"
@@ -3078,7 +3414,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$97 / month (≈RM400)"
+        "raw": "$96 / month (≈RM400)"
       },
       "url": "https://www.alldaycity.com/l/b436a7813c108e0a/",
       "link": "https://www.ibilik.com/room-rentals/019e4373-dce9-75e1-a844-2eaef8677f36/bilik-butterworth-makmandin"
@@ -3099,7 +3435,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$104 / month (≈RM430)"
+        "raw": "$103 / month (≈RM430)"
       },
       "url": "https://www.alldaycity.com/l/6dd096e98089c4a2/",
       "link": "https://www.ibilik.com/room-rentals/01a09e14-3d07-7af0-956e-255c9ab29081/single-aircond-room-at-serena-bay-condominium-georgetown-penang"
@@ -3120,7 +3456,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$104 / month (≈RM430)"
+        "raw": "$103 / month (≈RM430)"
       },
       "url": "https://www.alldaycity.com/l/3f8368818c87a112/",
       "link": "https://www.ibilik.com/room-rentals/01a0d7b1-f48d-7822-97e2-46c4287493f5/bilik-perempuan-disewa-kat-usm-penang-sungai-dua"
@@ -3141,7 +3477,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$182 / month (≈RM750)"
+        "raw": "$180 / month (≈RM750)"
       },
       "url": "https://www.alldaycity.com/l/31047d3dea240f6c/",
       "link": "https://www.ibilik.com/room-rentals/019aeae3-19df-7651-a2c1-22008cc3e26f/balcony-middle-room-midlands-condo-8222264"
@@ -3162,7 +3498,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$158 / month (≈RM650)"
+        "raw": "$156 / month (≈RM650)"
       },
       "url": "https://www.alldaycity.com/l/294508dd61a2ad57/",
       "link": "https://www.ibilik.com/room-rentals/01a0d641-21cd-7c43-a40f-4c3df88d55c4/medium-room-juru-sentral-icon-cityjuru-bukit-tengah-prai-indurtrial"
@@ -3183,7 +3519,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$141 / month (≈RM580)"
+        "raw": "$139 / month (≈RM580)"
       },
       "url": "https://www.alldaycity.com/l/24aaad6c40e2f34a/",
       "link": "https://www.ibilik.com/room-rentals/01a0d711-7a71-7480-b003-d1f663b7e433/palm-court-middle-room-female-only-fully-furnished-near-gurney-lotus"
@@ -3204,7 +3540,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$182 / month (≈RM750)"
+        "raw": "$180 / month (≈RM750)"
       },
       "url": "https://www.alldaycity.com/l/e88961d6818a99d0/",
       "link": "https://my.roomz.asia/rent/room/emcgvn/cozy-landed-master-room-with-private-bathroom-coway-water-machine-for-rent-at-penang-batu-kawan-eco-horizon-ashton-collection-bkip-the-ship-campus-bandar-cassiai-ikea-penang-design-village"
@@ -3225,7 +3561,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$206 / month (≈RM850)"
+        "raw": "$204 / month (≈RM850)"
       },
       "url": "https://www.alldaycity.com/l/e1d20b50da5d29cf/",
       "link": "https://www.ibilik.com/room-rentals/01a0ebd3-68d3-7b61-b191-0fc76d0867a0/premium-balcony-room-queensbays-bayan-lepas-1fr1"
@@ -3246,7 +3582,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$133 / month (≈RM550)"
+        "raw": "$132 / month (≈RM550)"
       },
       "url": "https://www.alldaycity.com/l/d9d291eea501a0a7/",
       "link": "https://my.roomz.asia/rent/room/rxvmrt/fully-furnished-room-to-rent-medium-room-location-bukit-mertajam-taman-gemilang"
@@ -3267,7 +3603,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$170 / month (≈RM700)"
+        "raw": "$168 / month (≈RM700)"
       },
       "url": "https://www.alldaycity.com/l/965f8ae1b0e36cf9/",
       "link": "https://www.ibilik.com/room-rentals/01a0ebc0-65f5-78c1-bc3d-82c704837161/bayan-lepasrelau-premium-medium-room-near-inti-fiz-queensbays"
@@ -3288,7 +3624,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$175 / month (≈RM720)"
+        "raw": "$173 / month (≈RM720)"
       },
       "url": "https://www.alldaycity.com/l/7e3b10523270096b/",
       "link": "https://www.ibilik.com/room-rentals/01a0ebcc-1eea-73c0-8f1b-7493fba16fa9/beautiful-medium-room-at-bayan-lepas"
@@ -3309,7 +3645,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$182 / month (≈RM750)"
+        "raw": "$180 / month (≈RM750)"
       },
       "url": "https://www.alldaycity.com/l/66d58d505dc0e370/",
       "link": "https://www.ibilik.com/room-rentals/01a0ebc5-4d14-7a33-88b9-c06280e280f9/premium-medium-room-bayan-lepasfor-rent"
@@ -3330,7 +3666,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$182 / month (≈RM750)"
+        "raw": "$180 / month (≈RM750)"
       },
       "url": "https://www.alldaycity.com/l/640b6985ce88e87e/",
       "link": "https://www.ibilik.com/room-rentals/01a0ebd0-f250-71a0-a299-4903c0bf2135/beautiful-room-with-private-balcony-bayan-lepas"
@@ -3351,7 +3687,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$182 / month (≈RM750)"
+        "raw": "$180 / month (≈RM750)"
       },
       "url": "https://www.alldaycity.com/l/31e2e822a332ed79/",
       "link": "https://my.roomz.asia/rent/room/fxigzr/i-santorini-penang-cozy-design-fully-furnished-with-no-blocking-pool-view-deluxe-mid-room"
@@ -3372,7 +3708,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$177 / month (≈RM730)"
+        "raw": "$175 / month (≈RM730)"
       },
       "url": "https://www.alldaycity.com/l/2bb1c2bfa9f9b943/",
       "link": "https://www.ibilik.com/room-rentals/01a0ebd6-f008-7812-8b6b-d205d7564146/big-cozy-medium-roombayan-lepas-sungai-ara"
@@ -3393,7 +3729,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$158 / month (≈RM650)"
+        "raw": "$156 / month (≈RM650)"
       },
       "url": "https://www.alldaycity.com/l/2941327e2211c55f/",
       "link": "https://www.ibilik.com/room-rentals/01a0ebbd-75f4-7e50-9146-62bd969e68a3/cozy-medium-room-for-rent-bayan-barulepas"
@@ -3414,7 +3750,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$109 / month (≈RM450)"
+        "raw": "$108 / month (≈RM450)"
       },
       "url": "https://www.alldaycity.com/l/211b5303a1fdb5d6/",
       "link": "https://my.roomz.asia/rent/room/sqvzmp/medium-room-at-taman-kota-permai-bukit-mertajam"
@@ -3435,7 +3771,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$199 / month (≈RM820)"
+        "raw": "$197 / month (≈RM820)"
       },
       "url": "https://www.alldaycity.com/l/1c916b57d8bd65ad/",
       "link": "https://www.ibilik.com/room-rentals/01a0ebc9-c834-7a21-91a4-aed4cfa9da98/direct-owner-medium-room-for-rent-queensbays-bayan-lepas-7msb"
@@ -3456,7 +3792,7 @@
       "salary": {
         "min": null,
         "max": null,
-        "raw": "$187 / month (≈RM770)"
+        "raw": "$185 / month (≈RM770)"
       },
       "url": "https://www.alldaycity.com/l/028274f6549bcf35/",
       "link": "https://www.ibilik.com/room-rentals/01a0ebc7-dd05-7cf3-ab43-af12b7f98f06/bayan-lepasbaru-beautiful-room-for-rent"
