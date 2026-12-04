@@ -1,0 +1,3173 @@
+{
+  "name": "alldaycity",
+  "place": "singapore",
+  "count": 91,
+  "listings": [
+    {
+      "uid": "0000003",
+      "title": "stable transit labs",
+      "description": "a small product studio and software consultancy specialising in cloud and systems engineering",
+      "type": "services",
+      "hub": "canary-wharf",
+      "tier": "posted",
+      "verified": true,
+      "source": "operator",
+      "reach": [
+        "worldwide"
+      ],
+      "url": "https://www.alldaycity.com/l/0000003/",
+      "link": "https://www.stabletransitlabs.com"
+    },
+    {
+      "uid": "0000006",
+      "title": "the forest origin",
+      "description": "rare woods, oud and renewable products from the forests of south east asia, sold online",
+      "type": "services",
+      "hub": "global",
+      "tier": "posted",
+      "verified": false,
+      "source": "operator",
+      "reach": [
+        "worldwide"
+      ],
+      "url": "https://www.alldaycity.com/l/0000006/",
+      "link": "https://theforestorigin.com"
+    },
+    {
+      "uid": "b8512bbfb43e245c",
+      "title": "sales representative",
+      "company": "veta virtual",
+      "description": "You will contact potential clients via phone, email, or online messages to learn their needs, explain products clearly, and handle objections while building relationships that lead to sales.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-12-02",
+      "salary": {
+        "min": 5208,
+        "max": 14250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/b8512bbfb43e245c/",
+      "link": "https://www.piperpiperpiper.com/jobs/b8512bbfb43e245c/"
+    },
+    {
+      "uid": "4fc3176f54458c8c",
+      "title": "paid media strategist: google & li",
+      "company": "properexpression",
+      "description": "You will own paid media strategy and execution for large client accounts, including launching, testing, tuning, and scaling campaigns on Google Ads, LinkedIn Ads, Meta Ads, and Bing Ads while writing SEC-regulated ad copy.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-12-02",
+      "salary": {
+        "min": 5242,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/4fc3176f54458c8c/",
+      "link": "https://www.piperpiperpiper.com/jobs/4fc3176f54458c8c/"
+    },
+    {
+      "uid": "cbcc067a0d51187f",
+      "title": "account executive",
+      "company": "euler",
+      "description": "You will act as a self-motivated Account Executive responsible for identifying high-value prospects, conducting cold outreach, and closing deals through outbound sales tactics.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-12-02",
+      "salary": {
+        "min": 5208,
+        "max": 14250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/cbcc067a0d51187f/",
+      "link": "https://www.piperpiperpiper.com/jobs/cbcc067a0d51187f/"
+    },
+    {
+      "uid": "05adbfaaada4135b",
+      "title": "senior recruiter, apj",
+      "company": "temporal",
+      "description": "You will manage full-cycle recruiting for engineering teams, source diverse talent through community outreach, and partner with hiring managers to align roles with business needs.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-12-02",
+      "salary": {
+        "min": 9276,
+        "max": 12174,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/05adbfaaada4135b/",
+      "link": "https://www.piperpiperpiper.com/jobs/05adbfaaada4135b/"
+    },
+    {
+      "uid": "93b7130af3348ed0",
+      "title": "d2c video editor - ai editing workflow",
+      "company": "elavate collagen",
+      "description": "You will create high-production video ads for Meta by editing VSLs, AI voiceovers, and animation clips from briefs while scaling winning content.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "dynamitejobs",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "ARE",
+        "ARG",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BIH",
+        "BOL",
+        "BRA",
+        "CAN",
+        "CHE",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DOM",
+        "ECU",
+        "EGY",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GHA",
+        "GRC",
+        "GTM",
+        "HKG",
+        "HND",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ISR",
+        "ITA",
+        "JPN",
+        "KEN",
+        "KOR",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDA",
+        "MEX",
+        "MKD",
+        "MLT",
+        "MNE",
+        "MYS",
+        "NGA",
+        "NIC",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "POL",
+        "PRT",
+        "PRY",
+        "ROU",
+        "SAU",
+        "SGP",
+        "SLV",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TUR",
+        "TWN",
+        "UKR",
+        "URY",
+        "USA",
+        "VEN",
+        "VNM",
+        "ZAF"
+      ],
+      "posted": "2026-11-30",
+      "salary": {
+        "min": 3750,
+        "max": 6458,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/93b7130af3348ed0/",
+      "link": "https://www.piperpiperpiper.com/jobs/93b7130af3348ed0/"
+    },
+    {
+      "uid": "66aa6876474aef21",
+      "title": "engineering productivity engineer",
+      "company": "supabase",
+      "description": "You will own the engineering operations experience from local setup to production deployment by building developer-centric tools such as IDEs, code search, testing, CI/CD, and AI-assisted workflows while optimizing team productivity metrics.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-25",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/66aa6876474aef21/",
+      "link": "https://www.piperpiperpiper.com/jobs/66aa6876474aef21/"
+    },
+    {
+      "uid": "fff21a49258640d6",
+      "title": "senior react full-stack developer",
+      "company": "lemon.io",
+      "description": "You will work as a Senior Node & React developer to build software solutions that improve business processes, manage client relationships, and deliver technical results independently.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "dynamitejobs",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "ARG",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BIH",
+        "BOL",
+        "BRA",
+        "CAN",
+        "CHE",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GTM",
+        "HKG",
+        "HND",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KOR",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDA",
+        "MEX",
+        "MKD",
+        "MLT",
+        "MNE",
+        "MYS",
+        "NIC",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "POL",
+        "PRT",
+        "PRY",
+        "ROU",
+        "SGP",
+        "SLV",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TUR",
+        "TWN",
+        "UKR",
+        "URY",
+        "USA",
+        "VEN",
+        "VNM",
+        "ZAF"
+      ],
+      "posted": "2026-11-24",
+      "salary": {
+        "min": 6250,
+        "max": 14938,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/fff21a49258640d6/",
+      "link": "https://www.piperpiperpiper.com/jobs/fff21a49258640d6/"
+    },
+    {
+      "uid": "5cbbac080bed3f22",
+      "title": "senior technical recruiter (global)",
+      "company": "bjak",
+      "description": "You will lead technical hiring across Engineering, Product, Data, AI, Infrastructure, and cybersecurity by partnering with stakeholders to define roles and mentor junior recruiters.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-11-23",
+      "salary": {
+        "min": 5000,
+        "max": 12081,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/5cbbac080bed3f22/",
+      "link": "https://www.piperpiperpiper.com/jobs/5cbbac080bed3f22/"
+    },
+    {
+      "uid": "4abd107adeafba54",
+      "title": "senior customer ai engineer - token factory",
+      "company": "nebius",
+      "description": "You will lead the transition of customer AI workloads from proof-of-concept to production, ensuring stability, performance, and cost-efficiency while acting as a trusted technical partner who resolves incidents and drives continuous optimization.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-11-23",
+      "salary": {
+        "min": 5469,
+        "max": 8438,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/4abd107adeafba54/",
+      "link": "https://www.piperpiperpiper.com/jobs/4abd107adeafba54/"
+    },
+    {
+      "uid": "9a85835f4782e712",
+      "title": "vip relationship manager",
+      "company": "consensys",
+      "description": "You will act as a China Relationship Manager to manage high-value traders and users in Mandarin-speaking regions, including recruiting, onboarding, and reporting on revenue targets.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "AUS",
+        "BGD",
+        "CHN",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KOR",
+        "LKA",
+        "MYS",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TWN",
+        "VNM"
+      ],
+      "posted": "2026-11-23",
+      "salary": {
+        "min": 5208,
+        "max": 14250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/9a85835f4782e712/",
+      "link": "https://www.piperpiperpiper.com/jobs/9a85835f4782e712/"
+    },
+    {
+      "uid": "335bad5c6288cb8b",
+      "title": "senior account executive, apac",
+      "company": "paddle",
+      "description": "You will act as an Account Executive in the APAC region who builds sales pipelines from self-sourced leads, manages the full sales cycle including demos and closing, and mentors new hires while collaborating with marketing and product teams.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-11-23",
+      "salary": {
+        "min": 5208,
+        "max": 14250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/335bad5c6288cb8b/",
+      "link": "https://www.piperpiperpiper.com/jobs/335bad5c6288cb8b/"
+    },
+    {
+      "uid": "65be6b6ba26c6072",
+      "title": "performance marketer (remote - worldwide)",
+      "company": "everai",
+      "description": "You will lead paid acquisition campaigns across Meta, TikTok, and other platforms while optimizing landing pages and scaling high-performing funnels to drive user growth.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-23",
+      "salary": {
+        "min": 4284,
+        "max": 5925,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/65be6b6ba26c6072/",
+      "link": "https://www.piperpiperpiper.com/jobs/65be6b6ba26c6072/"
+    },
+    {
+      "uid": "400e67ab437e7fa6",
+      "title": "corporate counsel, commercial",
+      "company": "carrot",
+      "description": "You will act as the legal partner to Carrot's commercial teams, negotiating and drafting high-volume vendor agreements such as master services agreements while translating regulatory risk into business strategies.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-21",
+      "salary": {
+        "min": 7413,
+        "max": 16874,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/400e67ab437e7fa6/",
+      "link": "https://www.piperpiperpiper.com/jobs/400e67ab437e7fa6/"
+    },
+    {
+      "uid": "9c33d73be18b971b",
+      "title": "physical therapist & performance trainer",
+      "company": "billion body",
+      "description": "You will act as a biomechanics specialist, personal trainer, and rehab specialist by designing and delivering training programmes, conducting in-person client sessions, and providing hands-on manual therapy for injuries or restrictions while working remotely when clients travel.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "dynamitejobs",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "ARE",
+        "ARG",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BIH",
+        "BOL",
+        "BRA",
+        "CAN",
+        "CHE",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DOM",
+        "ECU",
+        "EGY",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GHA",
+        "GRC",
+        "GTM",
+        "HKG",
+        "HND",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ISR",
+        "ITA",
+        "JPN",
+        "KEN",
+        "KOR",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDA",
+        "MEX",
+        "MKD",
+        "MLT",
+        "MNE",
+        "MYS",
+        "NGA",
+        "NIC",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "POL",
+        "PRT",
+        "PRY",
+        "ROU",
+        "SAU",
+        "SGP",
+        "SLV",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TUR",
+        "TWN",
+        "UKR",
+        "URY",
+        "USA",
+        "VEN",
+        "VNM",
+        "ZAF"
+      ],
+      "posted": "2026-11-21",
+      "salary": {
+        "min": 5835,
+        "max": 15502,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/9c33d73be18b971b/",
+      "link": "https://www.piperpiperpiper.com/jobs/9c33d73be18b971b/"
+    },
+    {
+      "uid": "22971407783f43f5",
+      "title": "senior paid media manager",
+      "company": "oyster",
+      "description": "You will own performance marketing strategy for inbound digital channels, partner with agencies to manage paid media vendors, and optimize ROAS while inheriting an existing program.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-20",
+      "salary": {
+        "min": 3920,
+        "max": 6837,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/22971407783f43f5/",
+      "link": "https://www.piperpiperpiper.com/jobs/22971407783f43f5/"
+    },
+    {
+      "uid": "336ac387c19ecb8d",
+      "title": "storage platform engineer",
+      "company": "supabase",
+      "description": "You will lead the architecture of Supabase's NVMe-oF storage platform by designing block-level snapshots, copy-on-write clones, and I/O isolation strategies.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-19",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/336ac387c19ecb8d/",
+      "link": "https://www.piperpiperpiper.com/jobs/336ac387c19ecb8d/"
+    },
+    {
+      "uid": "1720fceee7248e7b",
+      "title": "engineering manager - pipelines",
+      "company": "supabase",
+      "description": "You will lead the Pipelines team responsible for managing change data capture products that stream table changes from Supabase to destinations like BigQuery and Snowflake.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-12",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/1720fceee7248e7b/",
+      "link": "https://www.piperpiperpiper.com/jobs/1720fceee7248e7b/"
+    },
+    {
+      "uid": "1f703574f7b6adf6",
+      "title": "engineering manager - realtime",
+      "company": "supabase",
+      "description": "You will lead the Realtime team responsible for managing low-latency messaging, user state synchronization, and database change tracking across a globally distributed Elixir cluster.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-12",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/1f703574f7b6adf6/",
+      "link": "https://www.piperpiperpiper.com/jobs/1f703574f7b6adf6/"
+    },
+    {
+      "uid": "b3cdaffecbe6ac7f",
+      "title": "senior data engineer",
+      "company": "lemon.io",
+      "description": "You will work as a Senior Data Engineer or similar role, owning data pipelines from discovery to production while collaborating with technical clients.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remotive",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "ARG",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BIH",
+        "BOL",
+        "BRA",
+        "CAN",
+        "CHE",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GTM",
+        "HKG",
+        "HND",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KOR",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDA",
+        "MEX",
+        "MKD",
+        "MLT",
+        "MNE",
+        "MYS",
+        "NIC",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "POL",
+        "PRT",
+        "PRY",
+        "ROU",
+        "SGP",
+        "SLV",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TUR",
+        "TWN",
+        "UKR",
+        "URY",
+        "USA",
+        "VEN",
+        "VNM"
+      ],
+      "posted": "2026-11-11",
+      "salary": {
+        "min": 6042,
+        "max": 17551,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/b3cdaffecbe6ac7f/",
+      "link": "https://www.piperpiperpiper.com/jobs/b3cdaffecbe6ac7f/"
+    },
+    {
+      "uid": "7ccf6318390fc5c9",
+      "title": "developer relations engineer",
+      "company": "supabase",
+      "description": "You will create high-impact technical content such as videos and guides to help developers learn Supabase, build real-world projects using the platform, and represent the company at community events and livestreams.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-11",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/7ccf6318390fc5c9/",
+      "link": "https://www.piperpiperpiper.com/jobs/7ccf6318390fc5c9/"
+    },
+    {
+      "uid": "f7fd357469a41b67",
+      "title": "senior react full-stack developer",
+      "company": "lemon.io",
+      "description": "You will work as a Senior React Full-stack Engineer, collaborating with clients on technical projects while managing end-to-end development cycles.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remotive",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "ARG",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BIH",
+        "BOL",
+        "BRA",
+        "CAN",
+        "CHE",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GTM",
+        "HKG",
+        "HND",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KOR",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDA",
+        "MEX",
+        "MKD",
+        "MLT",
+        "MNE",
+        "MYS",
+        "NIC",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "POL",
+        "PRT",
+        "PRY",
+        "ROU",
+        "SGP",
+        "SLV",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TUR",
+        "TWN",
+        "UKR",
+        "URY",
+        "USA",
+        "VEN",
+        "VNM"
+      ],
+      "posted": "2026-11-10",
+      "salary": {
+        "min": 6250,
+        "max": 14938,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/f7fd357469a41b67/",
+      "link": "https://www.piperpiperpiper.com/jobs/f7fd357469a41b67/"
+    },
+    {
+      "uid": "70c95be71a7cedd6",
+      "title": "account executive (au, nz)",
+      "company": "supabase",
+      "description": "You will act as an Account Executive responsible for selling Supabase's commercial and enterprise solutions to founders and technical buyers in Australia and New Zealand, managing the full sales cycle from initial contact to deal closure while collaborating with engineering leaders.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "AUS",
+        "BGD",
+        "CHN",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KOR",
+        "LKA",
+        "MYS",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TWN",
+        "VNM"
+      ],
+      "posted": "2026-11-10",
+      "salary": {
+        "min": 5208,
+        "max": 14250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/70c95be71a7cedd6/",
+      "link": "https://www.piperpiperpiper.com/jobs/70c95be71a7cedd6/"
+    },
+    {
+      "uid": "00553aa9b0bc1893",
+      "title": "field engineer - asean",
+      "company": "cursor",
+      "description": "You will partner with enterprise customers to deliver technical discovery, proof-of-concept engagements, and solution designs for their engineering workflows.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-11-09",
+      "salary": {
+        "min": 6250,
+        "max": 7916,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/00553aa9b0bc1893/",
+      "link": "https://www.piperpiperpiper.com/jobs/00553aa9b0bc1893/"
+    },
+    {
+      "uid": "f200a35abe99dba6",
+      "title": "direct response creative strategist (long-form video ads – scaling 7-figure ecom brand)",
+      "company": "tegnorim llc",
+      "description": "You will craft compelling long-form video ad scripts (3–9 minutes) for cold traffic, analyze performance data to extract learnings, and collaborate with editors and media buyers while developing new creative angles based on emotional triggers and belief systems.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "dynamitejobs",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "ARE",
+        "ARG",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BIH",
+        "BOL",
+        "BRA",
+        "CAN",
+        "CHE",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DOM",
+        "ECU",
+        "EGY",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GHA",
+        "GRC",
+        "GTM",
+        "HKG",
+        "HND",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ISR",
+        "ITA",
+        "JPN",
+        "KEN",
+        "KOR",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDA",
+        "MEX",
+        "MKD",
+        "MLT",
+        "MNE",
+        "MYS",
+        "NGA",
+        "NIC",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "POL",
+        "PRT",
+        "PRY",
+        "ROU",
+        "SAU",
+        "SGP",
+        "SLV",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TUR",
+        "TWN",
+        "UKR",
+        "URY",
+        "USA",
+        "VEN",
+        "VNM",
+        "ZAF"
+      ],
+      "posted": "2026-11-07",
+      "salary": {
+        "min": 4167,
+        "max": 11250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/f200a35abe99dba6/",
+      "link": "https://www.piperpiperpiper.com/jobs/f200a35abe99dba6/"
+    },
+    {
+      "uid": "4eb5ac9a4119d843",
+      "title": "operations expert with python for ai supply chain task design",
+      "company": "toptal",
+      "description": "You will design real-world planning scenarios, write executable solutions within 75 minutes, build automated verification scripts, and document SOPs to ensure consistent evaluation of production systems.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-05",
+      "salary": {
+        "min": 4584,
+        "max": 12170,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/4eb5ac9a4119d843/",
+      "link": "https://www.piperpiperpiper.com/jobs/4eb5ac9a4119d843/"
+    },
+    {
+      "uid": "ff9fa8246904ac8f",
+      "title": "ml inference engineer – terminal-bench task designer (vllm / sglang / tensorrt-llm)",
+      "company": "toptal",
+      "description": "You will design complex, end-to-end terminal-based challenges using PyTorch or JAX, build automated verification systems to detect silent failures like numerical drift, and package reproducible Dockerized environments for rigorous testing.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-05",
+      "salary": {
+        "min": 6042,
+        "max": 17551,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/ff9fa8246904ac8f/",
+      "link": "https://www.piperpiperpiper.com/jobs/ff9fa8246904ac8f/"
+    },
+    {
+      "uid": "66593490fc77ed3f",
+      "title": "agile program manager",
+      "company": "toptal",
+      "description": "You will lead cross-functional Agile teams in planning, managing risks, and delivering business value through program-level coordination.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-05",
+      "salary": {
+        "min": 4584,
+        "max": 12170,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/66593490fc77ed3f/",
+      "link": "https://www.piperpiperpiper.com/jobs/66593490fc77ed3f/"
+    },
+    {
+      "uid": "b6c94da52b514401",
+      "title": "senior developer success engineer - singapore",
+      "company": "temporal",
+      "description": "You will troubleshoot complex infrastructure issues and optimize performance across AWS, GCP, Kubernetes, and microservices environments while guiding customers through deployment and scaling challenges.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-11-04",
+      "salary": {
+        "min": 8554,
+        "max": 11228,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/b6c94da52b514401/",
+      "link": "https://www.piperpiperpiper.com/jobs/b6c94da52b514401/"
+    },
+    {
+      "uid": "ce27c92b08f1f053",
+      "title": "senior developer relations, twitter brand rep",
+      "company": "supabase",
+      "description": "You will act as a trusted brand ambassador on Twitter by posting, replying to, and participating in developer conversations daily. You will share useful content about launches and industry trends while representing the company at events and podcasts.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-04",
+      "salary": {
+        "min": 7500,
+        "max": 8438,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/ce27c92b08f1f053/",
+      "link": "https://www.piperpiperpiper.com/jobs/ce27c92b08f1f053/"
+    },
+    {
+      "uid": "f1dce596a2270e38",
+      "title": "billing support specialist",
+      "company": "supabase",
+      "description": "You will handle billing inquiries across EMEA, resolve technical payment issues, triage cases, and collaborate with engineering teams to improve support workflows.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-11-02",
+      "salary": {
+        "min": 5000,
+        "max": 8334,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/f1dce596a2270e38/",
+      "link": "https://www.piperpiperpiper.com/jobs/f1dce596a2270e38/"
+    },
+    {
+      "uid": "aae8916dd1c8ddf7",
+      "title": "software engineer - ai tooling infrastructure",
+      "company": "supabase",
+      "description": "You will build and operate production backend services for Supabase's AI products, specifically the MCP server, while managing reliability targets, SLOs, and on-call rotations with a focus on TypeScript or Go.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-31",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/aae8916dd1c8ddf7/",
+      "link": "https://www.piperpiperpiper.com/jobs/aae8916dd1c8ddf7/"
+    },
+    {
+      "uid": "252ab3f589bc9791",
+      "title": "product manager -  administration & governance",
+      "company": "supabase",
+      "description": "You will own the product strategy and roadmap for internal innovation, ensuring Supabase serves as the default starting point for software built inside companies.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-31",
+      "salary": {
+        "min": 7188,
+        "max": 18792,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/252ab3f589bc9791/",
+      "link": "https://www.piperpiperpiper.com/jobs/252ab3f589bc9791/"
+    },
+    {
+      "uid": "0bdea9d0336fc391",
+      "title": "product manager - spark",
+      "company": "supabase",
+      "description": "You will own the product strategy and roadmap for Spark projects, which are lightweight backend solutions designed to provision instantly for agents building software.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-31",
+      "salary": {
+        "min": 7188,
+        "max": 18792,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/0bdea9d0336fc391/",
+      "link": "https://www.piperpiperpiper.com/jobs/0bdea9d0336fc391/"
+    },
+    {
+      "uid": "b752b325fc623c95",
+      "title": "ai trainers network - english",
+      "company": "welo global",
+      "description": "You will perform tasks such as annotating text or images, evaluating search results, and creating prompts for large language models while working with a diverse community of contributors.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "AUS",
+        "CAN",
+        "GBR",
+        "IRL",
+        "MYS",
+        "NZL",
+        "SGP",
+        "USA"
+      ],
+      "posted": "2026-10-31",
+      "salary": {
+        "min": 6042,
+        "max": 17551,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/b752b325fc623c95/",
+      "link": "https://www.piperpiperpiper.com/jobs/b752b325fc623c95/"
+    },
+    {
+      "uid": "3cea3b8c7dcd4faf",
+      "title": "recruiter, sales (apj)",
+      "company": "gitlab",
+      "description": "You will manage full-cycle hiring for sales and go-to-market roles, including account executives and solutions architects. You will partner with diverse hiring teams to build inclusive pipelines using market data, conduct structured interviews, and deliver candidate experiences that align with GitLab's values.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "AUS",
+        "SGP"
+      ],
+      "posted": "2026-10-31",
+      "salary": {
+        "min": 5000,
+        "max": 12081,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/3cea3b8c7dcd4faf/",
+      "link": "https://www.piperpiperpiper.com/jobs/3cea3b8c7dcd4faf/"
+    },
+    {
+      "uid": "bf0dfaca7cfe0552",
+      "title": "manager, sales recruiting (apj)",
+      "company": "gitlab",
+      "description": "You will lead sales recruitment across the APJ region, partnering with regional leaders to hire talent for quota-carrying roles and advising on hiring strategies.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "AUS",
+        "SGP"
+      ],
+      "posted": "2026-10-31",
+      "salary": {
+        "min": 5000,
+        "max": 12081,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/bf0dfaca7cfe0552/",
+      "link": "https://www.piperpiperpiper.com/jobs/bf0dfaca7cfe0552/"
+    },
+    {
+      "uid": "62e5ae41358b8328",
+      "title": "senior data engineer - asian timezones",
+      "company": "hermeneutic investments",
+      "description": "You will architect, implement, and operate the complete data infrastructure pipeline for research and trading operations, designing scalable systems to ingest, transform, and manage vast volumes of market data and news feeds.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "himalayas",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "CHN",
+        "SGP",
+        "TWN"
+      ],
+      "posted": "2026-10-31",
+      "salary": {
+        "min": 4895,
+        "max": 7122,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/62e5ae41358b8328/",
+      "link": "https://www.piperpiperpiper.com/jobs/62e5ae41358b8328/"
+    },
+    {
+      "uid": "1f54682005625a7a",
+      "title": "full-stack developer",
+      "company": "fluence international, inc.",
+      "description": "You will build secure, scalable web applications using React and Next.js, design data models with privacy in mind, and implement role-based access control for clinician workflows.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remotive",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-29",
+      "salary": {
+        "min": 292,
+        "max": 417,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/1f54682005625a7a/",
+      "link": "https://www.piperpiperpiper.com/jobs/1f54682005625a7a/"
+    },
+    {
+      "uid": "c50c39fdfdf4934e",
+      "title": "ai deployment manager - singapore",
+      "company": "cursor",
+      "description": "You will partner with enterprise customers to drive Grok adoption by aligning usage with business goals while serving as the primary internal voice for technical roadmaps and customer success.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-29",
+      "salary": {
+        "min": 5599,
+        "max": 7188,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/c50c39fdfdf4934e/",
+      "link": "https://www.piperpiperpiper.com/jobs/c50c39fdfdf4934e/"
+    },
+    {
+      "uid": "aeb95e120f380bbf",
+      "title": "senior back-end developerusa",
+      "company": "lemon.io",
+      "description": "You will work as a Senior Back-end Developer or Site Reliability Engineer, designing and shipping solutions using Golang, Python, or other specified technologies while collaborating with clients to solve complex distributed system problems.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remotive",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGR",
+        "BIH",
+        "CAN",
+        "CHE",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HRV",
+        "HUN",
+        "IRL",
+        "ISL",
+        "ITA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDA",
+        "MEX",
+        "MKD",
+        "MLT",
+        "MNE",
+        "NLD",
+        "NOR",
+        "POL",
+        "PRT",
+        "ROU",
+        "SAU",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "TUR",
+        "UKR",
+        "USA"
+      ],
+      "posted": "2026-10-27",
+      "salary": {
+        "min": 6250,
+        "max": 14938,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/aeb95e120f380bbf/",
+      "link": "https://www.piperpiperpiper.com/jobs/aeb95e120f380bbf/"
+    },
+    {
+      "uid": "60ef1298232777cf",
+      "title": "regional security manager, apac",
+      "company": "coinbase",
+      "description": "You will lead physical security operations across Asia-Pacific offices, managing risk registers, incident command during crises, and vendor contracts while ensuring compliance with local laws.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "greenhouse",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-26",
+      "salary": {
+        "min": 17683,
+        "max": 17683,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/60ef1298232777cf/",
+      "link": "https://www.piperpiperpiper.com/jobs/60ef1298232777cf/"
+    },
+    {
+      "uid": "212f4559d932ec93",
+      "title": "head of engineering",
+      "company": "lemon.io",
+      "description": "You will lead an engineering team to build a technology-driven platform that automates hiring by reducing timelines from weeks to hours, making critical architecture decisions and prioritizing features based on business impact.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remotive",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-26",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/212f4559d932ec93/",
+      "link": "https://www.piperpiperpiper.com/jobs/212f4559d932ec93/"
+    },
+    {
+      "uid": "41de6af1654bb9e4",
+      "title": "container engineer",
+      "company": "supabase",
+      "description": "You will design and maintain the internal container platform responsible for running Supabase's multi-tenant services, focusing on building automation tools, controllers, and observability systems to ensure reliability and cost-efficiency at scale.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-26",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/41de6af1654bb9e4/",
+      "link": "https://www.piperpiperpiper.com/jobs/41de6af1654bb9e4/"
+    },
+    {
+      "uid": "f657c356ae296360",
+      "title": "support engineer (apac - weekends)",
+      "company": "supabase",
+      "description": "You will act as a Support Engineer providing 10-hour daily shifts covering weekends in APAC hours to troubleshoot user issues with Supabase. Your main tasks involve triaging support cases from GitHub Issues, reproducing bugs for testing, and communicating directly with the product engineering team.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-26",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/f657c356ae296360/",
+      "link": "https://www.piperpiperpiper.com/jobs/f657c356ae296360/"
+    },
+    {
+      "uid": "31f2df68c4f7d451",
+      "title": "b2b marketing - singapore & ne asia",
+      "company": "elevenlabs",
+      "description": "We are looking for a powerhouse Growth Marketer to own and accelerate our B2B footprint in Singapore .",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-26",
+      "salary": {
+        "min": 4167,
+        "max": 11250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/31f2df68c4f7d451/",
+      "link": "https://www.piperpiperpiper.com/jobs/31f2df68c4f7d451/"
+    },
+    {
+      "uid": "e5d98b696bfbb1ac",
+      "title": "systems architect - apac",
+      "company": "elevenlabs",
+      "description": "We're looking for a RevOps Systems Architect to help build a modern, AI-powered revenue operations stack. This isn't a traditional Salesforce admin role.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-26",
+      "salary": {
+        "min": 6250,
+        "max": 7916,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/e5d98b696bfbb1ac/",
+      "link": "https://www.piperpiperpiper.com/jobs/e5d98b696bfbb1ac/"
+    },
+    {
+      "uid": "5eb3cdfefd159a6e",
+      "title": "software engineer - storage",
+      "company": "supabase",
+      "description": "You will work across the entire stack to improve storage performance, optimize asset delivery, and enhance edge network capabilities. Your daily tasks involve building scalable distributed systems, tuning production-grade PostgreSQL, and resolving escalated support issues while driving end-to-end developer experience improvements.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-24",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/5eb3cdfefd159a6e/",
+      "link": "https://www.piperpiperpiper.com/jobs/5eb3cdfefd159a6e/"
+    },
+    {
+      "uid": "71f82f572c0535b3",
+      "title": "data api engineer",
+      "company": "supabase",
+      "description": "You will work on the PostgreSQL driver for PostgREST to remove bottlenecks and improve performance while developing new features and bug fixes for a multitenant Data API.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-24",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/71f82f572c0535b3/",
+      "link": "https://www.piperpiperpiper.com/jobs/71f82f572c0535b3/"
+    },
+    {
+      "uid": "6e756df0ed536cf0",
+      "title": "ai trainer - video annotation",
+      "company": "imerit technology",
+      "description": "You will annotate short video clips by identifying objects, actions, and events while evaluating their quality against established guidelines.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remotive",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-22",
+      "salary": {
+        "min": 6666,
+        "max": 9505,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/6e756df0ed536cf0/",
+      "link": "https://www.piperpiperpiper.com/jobs/6e756df0ed536cf0/"
+    },
+    {
+      "uid": "79856818c3b59f1f",
+      "title": "customer solution architect (au, nz, sg)",
+      "company": "supabase",
+      "description": "You will act as a Customer Solutions Architect to drive adoption across diverse customers ranging from agile startups to highly scaled enterprises.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "AUS",
+        "BGD",
+        "CHN",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KOR",
+        "LKA",
+        "MYS",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TWN",
+        "VNM"
+      ],
+      "posted": "2026-10-22",
+      "salary": {
+        "min": 6250,
+        "max": 7916,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/79856818c3b59f1f/",
+      "link": "https://www.piperpiperpiper.com/jobs/79856818c3b59f1f/"
+    },
+    {
+      "uid": "f8cfd26aade1f25a",
+      "title": "lead partner marketing manager",
+      "company": "oyster",
+      "description": "You will design and execute partner marketing programs across Oyster's ecosystem, manage budgets, measure ROI, and align teams to drive demand through strategic partnerships.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-22",
+      "salary": {
+        "min": 5037,
+        "max": 9327,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/f8cfd26aade1f25a/",
+      "link": "https://www.piperpiperpiper.com/jobs/f8cfd26aade1f25a/"
+    },
+    {
+      "uid": "e529b95fd57db21b",
+      "title": "field engineer, commercial",
+      "company": "cursor",
+      "description": "You will partner with commercial customers to evaluate the Grok platform, build prototypes connecting multiple tools, and act as a trusted technical advisor during proof-of-concept engagements.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-22",
+      "salary": {
+        "min": 6250,
+        "max": 7916,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/e529b95fd57db21b/",
+      "link": "https://www.piperpiperpiper.com/jobs/e529b95fd57db21b/"
+    },
+    {
+      "uid": "4384860711a3af2f",
+      "title": "senior angular developer",
+      "company": "lemon.io",
+      "description": "You will work as a Senior Angular or .NET developer on client projects, focusing on end-to-end problem solving, technical architecture, and delivering business impact through remote collaboration.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "dynamitejobs",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "ARG",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BIH",
+        "BOL",
+        "BRA",
+        "CAN",
+        "CHE",
+        "CHL",
+        "CHN",
+        "COL",
+        "CRI",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "DOM",
+        "ECU",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "GTM",
+        "HKG",
+        "HND",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KOR",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MAR",
+        "MDA",
+        "MEX",
+        "MKD",
+        "MLT",
+        "MNE",
+        "MYS",
+        "NIC",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PAN",
+        "PER",
+        "PHL",
+        "POL",
+        "PRT",
+        "PRY",
+        "ROU",
+        "SGP",
+        "SLV",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TUR",
+        "TWN",
+        "UKR",
+        "URY",
+        "USA",
+        "VEN",
+        "VNM",
+        "ZAF"
+      ],
+      "posted": "2026-10-22",
+      "salary": {
+        "min": 6250,
+        "max": 14938,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/4384860711a3af2f/",
+      "link": "https://www.piperpiperpiper.com/jobs/4384860711a3af2f/"
+    },
+    {
+      "uid": "b27582d41d025a1f",
+      "title": "engineering manager - spark",
+      "company": "supabase",
+      "description": "You will lead an engineering team focused on Supabase Spark, an agentic database initiative supporting billions of databases. Your daily tasks include managing remote hiring plans, driving technical roadmaps, acting as Incident Commander for critical incidents, and ensuring high-trust culture through performance management and mentorship.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-21",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/b27582d41d025a1f/",
+      "link": "https://www.piperpiperpiper.com/jobs/b27582d41d025a1f/"
+    },
+    {
+      "uid": "ad6d391b7e41c672",
+      "title": "software engineer - turso",
+      "company": "supabase",
+      "description": "You will drive the progress of the Turso Open Source database, specifically focusing on the Postgres compatibility layer, while maintaining code reliability and ensuring system guarantees. You will also manage Turso Cloud operations, including the Cloud API and data plane, to improve scalability for supporting hundreds of millions of databases.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-21",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/ad6d391b7e41c672/",
+      "link": "https://www.piperpiperpiper.com/jobs/ad6d391b7e41c672/"
+    },
+    {
+      "uid": "710dc8193ecc4a98",
+      "title": "grc analyst",
+      "company": "supabase",
+      "description": "You will run risk assessments, maintain compliance registers, and manage SOC 2 and ISO/IEC 27001 controls while supporting internal audits and evidence collection.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-21",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/710dc8193ecc4a98/",
+      "link": "https://www.piperpiperpiper.com/jobs/710dc8193ecc4a98/"
+    },
+    {
+      "uid": "b03a623c727d9247",
+      "title": "solutions engineer, apac",
+      "company": "linear",
+      "description": "You will act as a technical partner for APAC sales prospects, delivering complex demos and migrations while building scalable demo environments to showcase enterprise workflows.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-21",
+      "salary": {
+        "min": 6250,
+        "max": 7916,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/b03a623c727d9247/",
+      "link": "https://www.piperpiperpiper.com/jobs/b03a623c727d9247/"
+    },
+    {
+      "uid": "30872b42c2bcd89c",
+      "title": "product support specialist, apac",
+      "company": "linear",
+      "description": "You will support customers by resolving technical issues via various channels, investigating bugs with the engineering team, and leading strategic projects that improve the support experience.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-21",
+      "salary": {
+        "min": 5599,
+        "max": 7188,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/30872b42c2bcd89c/",
+      "link": "https://www.piperpiperpiper.com/jobs/30872b42c2bcd89c/"
+    },
+    {
+      "uid": "530ecac04ac1ed5a",
+      "title": "customer success manager, apac",
+      "company": "linear",
+      "description": "You will act as the primary point of contact for customers in the APAC region, managing onboarding, support, and product advocacy to drive adoption and satisfaction.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-21",
+      "salary": {
+        "min": 5599,
+        "max": 7188,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/530ecac04ac1ed5a/",
+      "link": "https://www.piperpiperpiper.com/jobs/530ecac04ac1ed5a/"
+    },
+    {
+      "uid": "44c12d13bbe7f6b4",
+      "title": "sales manager - southeast asia",
+      "company": "stackadapt",
+      "description": "Reporting to the Director of Sales, you will own a broad territory and help grow StackAdapt’s presence across key SEA markets through disciplined pipeline management, sharp prioritisation, and a repeatable sales process.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "MYS",
+        "SGP"
+      ],
+      "posted": "2026-10-21",
+      "salary": {
+        "min": 8765,
+        "max": 12052,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/44c12d13bbe7f6b4/",
+      "link": "https://www.piperpiperpiper.com/jobs/44c12d13bbe7f6b4/"
+    },
+    {
+      "uid": "4f7f3ad9077270d4",
+      "title": "programmatic account manager",
+      "company": "stackadapt",
+      "description": "Act as the main point of contact for your portfolio of clients across a wide range of verticals. Design unique campaign strategies within the StackAdapt platform.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-21",
+      "salary": {
+        "min": 6558,
+        "max": 9017,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/4f7f3ad9077270d4/",
+      "link": "https://www.piperpiperpiper.com/jobs/4f7f3ad9077270d4/"
+    },
+    {
+      "uid": "db5719a6fe351d17",
+      "title": "graduate customer success manager",
+      "company": "canonical",
+      "description": "Although you will primarily focus on the Tech segment, including the store customers, you will also have a portfolio assigned. Ubuntu is chosen by thousands of new users every month.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-20",
+      "salary": {
+        "min": 5000,
+        "max": 8334,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/db5719a6fe351d17/",
+      "link": "https://www.piperpiperpiper.com/jobs/db5719a6fe351d17/"
+    },
+    {
+      "uid": "4a28658b0e794942",
+      "title": "global financial crime/sanctions legal counsel",
+      "company": "binance",
+      "description": "Serve as the lead legal counsel and subject matter expert across financial crime disciplines including sanctions (OFAC, UN, EU, UK, and other regimes), AML/CFT, anti-bribery and corruption (ABC), fraud, and market abuse.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "ALB",
+        "ARE",
+        "AUS",
+        "AUT",
+        "BEL",
+        "BGD",
+        "BGR",
+        "BIH",
+        "CHE",
+        "CHN",
+        "CYP",
+        "CZE",
+        "DEU",
+        "DNK",
+        "ESP",
+        "EST",
+        "FIN",
+        "FRA",
+        "GBR",
+        "GRC",
+        "HKG",
+        "HRV",
+        "HUN",
+        "IDN",
+        "IND",
+        "IRL",
+        "ISL",
+        "ITA",
+        "JPN",
+        "KOR",
+        "LKA",
+        "LTU",
+        "LUX",
+        "LVA",
+        "MDA",
+        "MKD",
+        "MLT",
+        "MNE",
+        "MYS",
+        "NLD",
+        "NOR",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PHL",
+        "POL",
+        "PRT",
+        "ROU",
+        "SGP",
+        "SRB",
+        "SVK",
+        "SVN",
+        "SWE",
+        "THA",
+        "TUR",
+        "TWN",
+        "UKR",
+        "VNM"
+      ],
+      "posted": "2026-10-20",
+      "salary": {
+        "min": 7413,
+        "max": 16874,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/4a28658b0e794942/",
+      "link": "https://www.piperpiperpiper.com/jobs/4a28658b0e794942/"
+    },
+    {
+      "uid": "ba3bc1f88cc86c7c",
+      "title": "dutch sports localization specialist (football)",
+      "company": "welo global",
+      "description": "Welocalize is seeking passionate and culturally fluent Sports Subject Matter Experts specialized in football with exceptional writing skills to join our localization team.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-20",
+      "salary": {
+        "min": 3750,
+        "max": 6458,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/ba3bc1f88cc86c7c/",
+      "link": "https://www.piperpiperpiper.com/jobs/ba3bc1f88cc86c7c/"
+    },
+    {
+      "uid": "880a7ecf778a541f",
+      "title": "conceptual copywriter",
+      "company": "superside",
+      "description": "Superside is looking for a talented Conceptual Copywriter to ideate and execute impactful creative work across digital campaigns and marketing channels. Develop concept-driven copy and campaign ideas across digital advertising, landing pages, email, and social channels.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-19",
+      "salary": {
+        "min": 3750,
+        "max": 6458,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/880a7ecf778a541f/",
+      "link": "https://www.piperpiperpiper.com/jobs/880a7ecf778a541f/"
+    },
+    {
+      "uid": "f470636767c6741f",
+      "title": "conceptual art director",
+      "company": "superside",
+      "description": "Superside is looking for a talented Conceptual Art Director with a passion for Generative AI to create bold, high-performing digital campaigns for top global brands.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-19",
+      "salary": {
+        "min": 5000,
+        "max": 12500,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/f470636767c6741f/",
+      "link": "https://www.piperpiperpiper.com/jobs/f470636767c6741f/"
+    },
+    {
+      "uid": "c4639eb80e77479c",
+      "title": "hebrew freelance translator & copy editor (product, marketing & ui content)",
+      "company": "welo global",
+      "description": "hebrew freelance translator & copy editor (product, marketing & ui content)",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-18",
+      "salary": {
+        "min": 5000,
+        "max": 12500,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/c4639eb80e77479c/",
+      "link": "https://www.piperpiperpiper.com/jobs/c4639eb80e77479c/"
+    },
+    {
+      "uid": "3596062e3def42ec",
+      "title": "english to burmese (myanmar) linguist & copy editor for product, marketing & ui content",
+      "company": "welo global",
+      "description": "english to burmese (myanmar) linguist & copy editor for product, marketing & ui content",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-18",
+      "salary": {
+        "min": 5000,
+        "max": 12500,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/3596062e3def42ec/",
+      "link": "https://www.piperpiperpiper.com/jobs/3596062e3def42ec/"
+    },
+    {
+      "uid": "9bd12233a15d2a24",
+      "title": "enterprise customer success manager",
+      "company": "canonical",
+      "description": "Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "jobicy",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-18",
+      "salary": {
+        "min": 5000,
+        "max": 8334,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/9bd12233a15d2a24/",
+      "link": "https://www.piperpiperpiper.com/jobs/9bd12233a15d2a24/"
+    },
+    {
+      "uid": "9515563e7654c966",
+      "title": "sdk engineer - python",
+      "company": "supabase",
+      "description": "You will build and maintain the Python SDK by designing APIs with both sync and async flavors, ensuring full type safety through protocols and generics while collaborating with teams responsible for documentation, release automation, and open-source community contributions.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-16",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/9515563e7654c966/",
+      "link": "https://www.piperpiperpiper.com/jobs/9515563e7654c966/"
+    },
+    {
+      "uid": "5b9e3a55a43b2eca",
+      "title": "integrated campaign manager",
+      "company": "oyster",
+      "description": "You will lead integrated growth campaigns for prospective customers, planning multi-channel strategies to drive pipeline and revenue. You will partner with sales and marketing teams to execute initiatives like webinars and events while optimizing spend based on data-driven results.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-16",
+      "salary": {
+        "min": 5002,
+        "max": 6179,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/5b9e3a55a43b2eca/",
+      "link": "https://www.piperpiperpiper.com/jobs/5b9e3a55a43b2eca/"
+    },
+    {
+      "uid": "cf0c90b21fefdd7b",
+      "title": "site reliability engineer",
+      "company": "supabase",
+      "description": "You will partner with service teams to define SLIs and SLOs grounded in customer experience, own the Operational Readiness Review process, and strengthen the incident-to-improvement pipeline by driving systemic fixes across a distributed organization.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-15",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/cf0c90b21fefdd7b/",
+      "link": "https://www.piperpiperpiper.com/jobs/cf0c90b21fefdd7b/"
+    },
+    {
+      "uid": "815b1a4d2d90d84d",
+      "title": "finops data engineer",
+      "company": "supabase",
+      "description": "You will build FinOps data pipelines using dbt and BigQuery to reconcile cloud cost and usage data into trustworthy mart tables, while designing statistical forecasting models and anomaly detection systems to identify savings opportunities.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-14",
+      "salary": {
+        "min": 6042,
+        "max": 17551,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/815b1a4d2d90d84d/",
+      "link": "https://www.piperpiperpiper.com/jobs/815b1a4d2d90d84d/"
+    },
+    {
+      "uid": "eca1e8cf8287aad7",
+      "title": "adoption strategist - apac",
+      "company": "elevenlabs",
+      "description": "You will design and run scalable adoption programs for customers, focusing on onboarding tracks, playbooks, and workshops to drive enterprise use cases. You will work with account management and cross-functional teams to deliver enablement campaigns while maintaining deep product expertise across voice AI platforms.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-14",
+      "salary": {
+        "min": 5416,
+        "max": 8270,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/eca1e8cf8287aad7/",
+      "link": "https://www.piperpiperpiper.com/jobs/eca1e8cf8287aad7/"
+    },
+    {
+      "uid": "14b7ac73221a60b8",
+      "title": "platform engineer - compute",
+      "company": "supabase",
+      "description": "You will design, build, and operate high-scale compute systems using Go and TypeScript to power project provisioning and multi-region scaling.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-13",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/14b7ac73221a60b8/",
+      "link": "https://www.piperpiperpiper.com/jobs/14b7ac73221a60b8/"
+    },
+    {
+      "uid": "af64470f64f60606",
+      "title": "presales architect",
+      "company": "twilio",
+      "description": "You will act as a Presales Architect to design scalable communication solutions for enterprise clients, translating complex business needs into technical architectures while collaborating with sales teams on proof-of-concept demonstrations.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "greenhouse",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-13",
+      "salary": {
+        "min": 6250,
+        "max": 7916,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/af64470f64f60606/",
+      "link": "https://www.piperpiperpiper.com/jobs/af64470f64f60606/"
+    },
+    {
+      "uid": "797a7ec3f9dbfe3c",
+      "title": "remote office assistant",
+      "company": "coalition technologies",
+      "description": "You will handle administrative tasks such as answering phones, completing entry-level bookkeeping, resolving billing issues, and organizing client documents while working with the content team on reporting.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remotive",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-11",
+      "salary": {
+        "min": 4584,
+        "max": 12170,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/797a7ec3f9dbfe3c/",
+      "link": "https://www.piperpiperpiper.com/jobs/797a7ec3f9dbfe3c/"
+    },
+    {
+      "uid": "28b96e6e14b86a74",
+      "title": "platform engineer, managed postgres",
+      "company": "supabase",
+      "description": "You will design and implement distributed services using TypeScript and Go to build core platform systems. Your daily work involves leading projects focused on scalability, reliability, and cost efficiency while collaborating with product teams to deliver features from design to production.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-09",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/28b96e6e14b86a74/",
+      "link": "https://www.piperpiperpiper.com/jobs/28b96e6e14b86a74/"
+    },
+    {
+      "uid": "114501bc2b365368",
+      "title": "cloud platform engineer",
+      "company": "supabase",
+      "description": "You will design cloud governance frameworks across AWS and GCP, build reusable Infrastructure as Code primitives, and create self-service platforms to empower engineering teams.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-09",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/114501bc2b365368/",
+      "link": "https://www.piperpiperpiper.com/jobs/114501bc2b365368/"
+    },
+    {
+      "uid": "ea6e12680ee7a3b8",
+      "title": "inside sales contractor",
+      "company": "credit wellness, llc",
+      "description": "You will act as a KPI-driven sales representative who educates inbound callers on credit standing, consults them for potential service enrollment, and builds rapport while working independently with remote support.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remotive",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-08",
+      "salary": {
+        "min": 2083,
+        "max": 2917,
+        "currency": "USD",
+        "period": "month"
+      },
+      "url": "https://www.alldaycity.com/l/ea6e12680ee7a3b8/",
+      "link": "https://www.piperpiperpiper.com/jobs/ea6e12680ee7a3b8/"
+    },
+    {
+      "uid": "46107c68b85eeec7",
+      "title": "tier iii service desk engineer",
+      "company": "unio digital",
+      "description": "You will lead the helpdesk environment for managed service clients, coordinate client projects as a bridge between technical teams and customers, and provide direct end-user support while mentoring Tier I and II technicians.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remotive",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-07",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/46107c68b85eeec7/",
+      "link": "https://www.piperpiperpiper.com/jobs/46107c68b85eeec7/"
+    },
+    {
+      "uid": "582f90d61b667746",
+      "title": "member of client experience, cxm",
+      "company": "anchorage digital",
+      "description": "You will provide white glove client experience support by managing institutional account activities, responding to inquiries, and serving as an advocate for clients while ensuring risk-conscious transaction handling.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "lever",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-07",
+      "salary": {
+        "min": 4584,
+        "max": 12170,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/582f90d61b667746/",
+      "link": "https://www.piperpiperpiper.com/jobs/582f90d61b667746/"
+    },
+    {
+      "uid": "3d655d4b05f3da44",
+      "title": "product manager - realtime",
+      "company": "supabase",
+      "description": "You will own the surface area where developers build live, collaborative apps on Supabase Realtime, working with the Engineering team to shape the roadmap while collaborating with Design and GTM partners.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-07",
+      "salary": {
+        "min": 7188,
+        "max": 18792,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/3d655d4b05f3da44/",
+      "link": "https://www.piperpiperpiper.com/jobs/3d655d4b05f3da44/"
+    },
+    {
+      "uid": "42073b0973779ee1",
+      "title": "product manager - auth",
+      "company": "supabase",
+      "description": "You will own Supabase Auth as the primary interface for user authentication and authorization, defining problem statements and solution rationale while collaborating with engineering, design, security, and GTM teams to shape developer experiences.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-07",
+      "salary": {
+        "min": 7188,
+        "max": 18792,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/42073b0973779ee1/",
+      "link": "https://www.piperpiperpiper.com/jobs/42073b0973779ee1/"
+    },
+    {
+      "uid": "e370ed0fa35fe79b",
+      "title": "strategic account executive - singapore",
+      "company": "elevenlabs",
+      "description": "You will own strategic accounts in Singapore to drive new business and expansion by architecting custom solutions, building executive relationships, and translating customer needs into product roadmaps.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "SGP"
+      ],
+      "posted": "2026-10-07",
+      "salary": {
+        "min": 5208,
+        "max": 14250,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/e370ed0fa35fe79b/",
+      "link": "https://www.piperpiperpiper.com/jobs/e370ed0fa35fe79b/"
+    },
+    {
+      "uid": "62128ef12568665b",
+      "title": "project manager",
+      "company": "spiralyze",
+      "description": "You’ll manage cross-functional teams of 5–10 people and ensure tests move smoothly from idea → build → launch → analysis. You’ll spot risks early, unblock teams, and make sure nothing falls through the cracks.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "remoteok",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-06",
+      "salary": {
+        "min": 4584,
+        "max": 12170,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/62128ef12568665b/",
+      "link": "https://www.piperpiperpiper.com/jobs/62128ef12568665b/"
+    },
+    {
+      "uid": "33ea36d4e1109125",
+      "title": "executive assistant to the ceo",
+      "company": "supabase",
+      "description": "You will act as an Executive Assistant to the CEO, managing calendar operations, inbox triage, and communication across a fast-paced, remote-first organization.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "AUS",
+        "BGD",
+        "CHN",
+        "HKG",
+        "IDN",
+        "IND",
+        "JPN",
+        "KOR",
+        "LKA",
+        "MYS",
+        "NPL",
+        "NZL",
+        "PAK",
+        "PHL",
+        "SGP",
+        "THA",
+        "TWN",
+        "VNM"
+      ],
+      "posted": "2026-10-06",
+      "salary": {
+        "min": 4584,
+        "max": 12170,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/33ea36d4e1109125/",
+      "link": "https://www.piperpiperpiper.com/jobs/33ea36d4e1109125/"
+    },
+    {
+      "uid": "8769754780f0ae48",
+      "title": "postgres deployment engineer",
+      "company": "supabase",
+      "description": "You will work with the PostgreSQL team to own stability and deployment of Supabase products by packaging software into Docker images and AWS AMIs via Nix or Debian. Your daily tasks involve resolving production issues, contributing to GitHub Actions and testing tools, and ensuring reliable upgrades for major and minor releases.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-06",
+      "salary": {
+        "min": 7083,
+        "max": 8854,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/8769754780f0ae48/",
+      "link": "https://www.piperpiperpiper.com/jobs/8769754780f0ae48/"
+    },
+    {
+      "uid": "51c6cddc9f74b6d7",
+      "title": "head of ai native operations",
+      "company": "supabase",
+      "description": "You will lead the autonomous agent platform that runs Supabase's internal operations, designing architecture, building critical pieces, and ensuring every agent is safe, correct, and continuously improving while replacing human workflows with fully owned automated systems.",
+      "type": "job",
+      "hub": "global",
+      "tier": "discovered",
+      "verified": false,
+      "source": "ashby",
+      "reach": [
+        "worldwide"
+      ],
+      "open": [
+        "worldwide"
+      ],
+      "posted": "2026-10-05",
+      "salary": {
+        "min": 4584,
+        "max": 12170,
+        "currency": "USD",
+        "period": "month",
+        "estimated": true
+      },
+      "url": "https://www.alldaycity.com/l/51c6cddc9f74b6d7/",
+      "link": "https://www.piperpiperpiper.com/jobs/51c6cddc9f74b6d7/"
+    }
+  ]
+}
